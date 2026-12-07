@@ -1,0 +1,7 @@
+const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export function safeMediaUrl(value){if(typeof value!=='string')return false;try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password}catch{return /^\/assets\/[a-zA-Z0-9/_ .-]+$/.test(value)&&!value.includes('..')}}
+export function carousel(items=[],title='Galería'){
+ const slides=items.filter(x=>x&&['image','video'].includes(x.type)&&safeMediaUrl(x.src));
+ if(!slides.length)return '<p class="media-empty">Fotografías y videos próximamente.</p>';
+ return '<div class="media-carousel" role="region" aria-roledescription="carrusel" aria-label="'+escape(title)+'"><div class="media-track" tabindex="0">'+slides.map((x,i)=>'<figure class="media-slide" role="group" aria-roledescription="diapositiva" aria-label="'+(i+1)+' de '+slides.length+'">'+(x.type==='video'?'<video controls playsinline preload="none" data-src="'+escape(x.src)+'"'+(safeMediaUrl(x.poster)?' poster="'+escape(x.poster)+'"':'')+' aria-label="'+escape(x.alt||title)+'"></video>':'<img loading="lazy" decoding="async" src="'+escape(x.src)+'" alt="'+escape(x.alt||title)+'">')+(x.caption?'<figcaption>'+escape(x.caption)+'</figcaption>':'')+'</figure>').join('')+'</div><div class="media-controls"'+(slides.length===1?' hidden':'')+'><button type="button" data-prev aria-label="Anterior">‹</button><span aria-live="polite" data-position>1 / '+slides.length+'</span><button type="button" data-next aria-label="Siguiente">›</button></div></div>';
+}

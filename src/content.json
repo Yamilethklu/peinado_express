@@ -46,7 +46,17 @@
           "price": null
         }
       ],
-      "photos": []
+      "photos": [],
+      "media": {
+        "inicio": [],
+        "servicios": [],
+        "galeria": [],
+        "eventos": [],
+        "dias": [],
+        "promociones": [],
+        "ubicacion": [],
+        "contacto": []
+      }
     },
     {
       "slug": "xalapa-araucarias",
@@ -92,7 +102,17 @@
           "price": null
         }
       ],
-      "photos": []
+      "photos": [],
+      "media": {
+        "inicio": [],
+        "servicios": [],
+        "galeria": [],
+        "eventos": [],
+        "dias": [],
+        "promociones": [],
+        "ubicacion": [],
+        "contacto": []
+      }
     },
     {
       "slug": "xalapa-avila-camacho",
@@ -138,7 +158,17 @@
           "price": null
         }
       ],
-      "photos": []
+      "photos": [],
+      "media": {
+        "inicio": [],
+        "servicios": [],
+        "galeria": [],
+        "eventos": [],
+        "dias": [],
+        "promociones": [],
+        "ubicacion": [],
+        "contacto": []
+      }
     },
     {
       "slug": "xalapa-cumbres",
@@ -184,7 +214,17 @@
           "price": null
         }
       ],
-      "photos": []
+      "photos": [],
+      "media": {
+        "inicio": [],
+        "servicios": [],
+        "galeria": [],
+        "eventos": [],
+        "dias": [],
+        "promociones": [],
+        "ubicacion": [],
+        "contacto": []
+      }
     },
     {
       "slug": "veracruz",
@@ -230,7 +270,17 @@
           "price": null
         }
       ],
-      "photos": []
+      "photos": [],
+      "media": {
+        "inicio": [],
+        "servicios": [],
+        "galeria": [],
+        "eventos": [],
+        "dias": [],
+        "promociones": [],
+        "ubicacion": [],
+        "contacto": []
+      }
     },
     {
       "slug": "merida",
@@ -272,11 +322,79 @@
           "price": null
         }
       ],
-      "photos": []
+      "photos": [],
+      "media": {
+        "inicio": [],
+        "servicios": [],
+        "galeria": [],
+        "eventos": [],
+        "dias": [],
+        "promociones": [],
+        "ubicacion": [],
+        "contacto": []
+      }
     }
   ],
   "events": [],
   "brandDays": [],
   "promotions": [],
-  "products": []
+  "products": [],
+  "media": {
+    "inicio": [
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Inspiración de belleza",
+        "caption": "Imagen ilustrativa"
+      },
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Interior de salón de referencia",
+        "caption": "Imagen ilustrativa"
+      }
+    ],
+    "servicios": [
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Inspiración de cabello",
+        "caption": "Imagen ilustrativa"
+      },
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Cuidado de belleza",
+        "caption": "Imagen ilustrativa"
+      }
+    ],
+    "galeria": [
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Estilo de cabello",
+        "caption": "Imagen ilustrativa"
+      },
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Belleza",
+        "caption": "Imagen ilustrativa"
+      },
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80",
+        "alt": "Salón de referencia",
+        "caption": "Imagen ilustrativa"
+      }
+    ],
+    "nosotros": [],
+    "sucursales": [],
+    "eventos": [],
+    "dias": [],
+    "promociones": [],
+    "marcas": [],
+    "tienda": [],
+    "contacto": []
+  }
 }
