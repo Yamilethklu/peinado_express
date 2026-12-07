@@ -1,0 +1,3 @@
+export const generalServices=["Coloración y balayage","Cortes y peinados","Cuidado capilar","Maquillaje y cuidado personal"];
+export function recommend(branches,city,zone,service){const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();return branches.filter(b=>b.city===city&&(service!=="Depilación"||b.slug!=="merida")).sort((a,b)=>{const z=norm(zone);return z?Number(norm(b.name+" "+b.address).includes(z))-Number(norm(a.name+" "+a.address).includes(z)):0})}
+export function waLink(number,message){return /^52\d{10}$/.test(number)? "https://wa.me/"+number+"?text="+encodeURIComponent(message):null}

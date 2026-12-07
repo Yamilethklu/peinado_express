@@ -1,0 +1,282 @@
+{
+  "facebook": "https://www.facebook.com/PeinadoExpressXal",
+  "callCenter": "",
+  "branches": [
+    {
+      "slug": "coatepec",
+      "name": "Coatepec",
+      "city": "Coatepec",
+      "address": "Colón 9, Centro, Coatepec, Veracruz, México",
+      "phone": "2281290002",
+      "hours": "Lunes a viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
+      "facebook": "https://www.facebook.com/PeinadoExpressXal",
+      "whatsapp": "",
+      "parking": false,
+      "services": [
+        {
+          "name": "Corte de cabello",
+          "price": null
+        },
+        {
+          "name": "Coloración y balayage",
+          "price": null
+        },
+        {
+          "name": "Peinados",
+          "price": null
+        },
+        {
+          "name": "Maquillaje",
+          "price": null
+        },
+        {
+          "name": "Tratamientos capilares",
+          "price": null
+        },
+        {
+          "name": "Manicura y pedicura",
+          "price": null
+        },
+        {
+          "name": "Depilación",
+          "price": null
+        },
+        {
+          "name": "Barbería",
+          "price": null
+        }
+      ],
+      "photos": []
+    },
+    {
+      "slug": "xalapa-araucarias",
+      "name": "Xalapa Araucarias",
+      "city": "Xalapa",
+      "address": "Av. Araucarias 73, piso 1, Inmecafe, Xalapa, Veracruz, México",
+      "phone": "2288136374",
+      "hours": "Lunes a viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
+      "facebook": "https://www.facebook.com/PeinadoExpressXal",
+      "whatsapp": "",
+      "parking": true,
+      "services": [
+        {
+          "name": "Corte de cabello",
+          "price": null
+        },
+        {
+          "name": "Coloración y balayage",
+          "price": null
+        },
+        {
+          "name": "Peinados",
+          "price": null
+        },
+        {
+          "name": "Maquillaje",
+          "price": null
+        },
+        {
+          "name": "Tratamientos capilares",
+          "price": null
+        },
+        {
+          "name": "Manicura y pedicura",
+          "price": null
+        },
+        {
+          "name": "Depilación",
+          "price": null
+        },
+        {
+          "name": "Barbería",
+          "price": null
+        }
+      ],
+      "photos": []
+    },
+    {
+      "slug": "xalapa-avila-camacho",
+      "name": "Xalapa Ávila Camacho",
+      "city": "Xalapa",
+      "address": "Av. Manuel Ávila Camacho 216, Centro, Xalapa, Veracruz, México",
+      "phone": "2288148920",
+      "hours": "Lunes a viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
+      "facebook": "https://www.facebook.com/PeinadoExpressXal",
+      "whatsapp": "",
+      "parking": false,
+      "services": [
+        {
+          "name": "Corte de cabello",
+          "price": null
+        },
+        {
+          "name": "Coloración y balayage",
+          "price": null
+        },
+        {
+          "name": "Peinados",
+          "price": null
+        },
+        {
+          "name": "Maquillaje",
+          "price": null
+        },
+        {
+          "name": "Tratamientos capilares",
+          "price": null
+        },
+        {
+          "name": "Manicura y pedicura",
+          "price": null
+        },
+        {
+          "name": "Depilación",
+          "price": null
+        },
+        {
+          "name": "Barbería",
+          "price": null
+        }
+      ],
+      "photos": []
+    },
+    {
+      "slug": "xalapa-cumbres",
+      "name": "Xalapa Cumbres",
+      "city": "Xalapa",
+      "address": "Paseo de los Alpes 37, Residencial Las Cumbres, Xalapa, Veracruz, México",
+      "phone": "2286885130",
+      "hours": "Lunes a viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
+      "facebook": "https://www.facebook.com/pages/Peinado-Express-Cumbres/1553295174973291",
+      "whatsapp": "",
+      "parking": false,
+      "services": [
+        {
+          "name": "Corte de cabello",
+          "price": null
+        },
+        {
+          "name": "Coloración y balayage",
+          "price": null
+        },
+        {
+          "name": "Peinados",
+          "price": null
+        },
+        {
+          "name": "Maquillaje",
+          "price": null
+        },
+        {
+          "name": "Tratamientos capilares",
+          "price": null
+        },
+        {
+          "name": "Manicura y pedicura",
+          "price": null
+        },
+        {
+          "name": "Depilación",
+          "price": null
+        },
+        {
+          "name": "Barbería",
+          "price": null
+        }
+      ],
+      "photos": []
+    },
+    {
+      "slug": "veracruz",
+      "name": "Veracruz · Boca del Río",
+      "city": "Veracruz",
+      "address": "Plaza Veleros, Blvd. Boca del Río–Antón Lizardo 901-F-06, El Conchal, Veracruz, México",
+      "phone": "2293656633",
+      "hours": "Lunes a sábado 8:00–20:00 · Domingo 10:00–16:00",
+      "facebook": "https://www.facebook.com/profile.php?id=100092015439308",
+      "whatsapp": "",
+      "parking": false,
+      "services": [
+        {
+          "name": "Corte de cabello",
+          "price": null
+        },
+        {
+          "name": "Coloración y balayage",
+          "price": null
+        },
+        {
+          "name": "Peinados",
+          "price": null
+        },
+        {
+          "name": "Maquillaje",
+          "price": null
+        },
+        {
+          "name": "Tratamientos capilares",
+          "price": null
+        },
+        {
+          "name": "Manicura y pedicura",
+          "price": null
+        },
+        {
+          "name": "Depilación",
+          "price": null
+        },
+        {
+          "name": "Barbería",
+          "price": null
+        }
+      ],
+      "photos": []
+    },
+    {
+      "slug": "merida",
+      "name": "Mérida",
+      "city": "Mérida",
+      "address": "Plaza Di Bari, C. 30 337B, local 8, San Ramón Norte, Mérida, Yucatán, México",
+      "phone": "9995066917",
+      "hours": "Lunes a sábado 9:00–19:00 · Domingo 10:00–16:00",
+      "facebook": "https://www.facebook.com/profile.php?id=61576959045631",
+      "whatsapp": "",
+      "parking": false,
+      "services": [
+        {
+          "name": "Corte de cabello",
+          "price": null
+        },
+        {
+          "name": "Coloración y balayage",
+          "price": null
+        },
+        {
+          "name": "Peinados",
+          "price": null
+        },
+        {
+          "name": "Maquillaje",
+          "price": null
+        },
+        {
+          "name": "Tratamientos capilares",
+          "price": null
+        },
+        {
+          "name": "Manicura y pedicura",
+          "price": null
+        },
+        {
+          "name": "Barbería",
+          "price": null
+        }
+      ],
+      "photos": []
+    }
+  ],
+  "events": [],
+  "brandDays": [],
+  "promotions": [],
+  "products": []
+}
