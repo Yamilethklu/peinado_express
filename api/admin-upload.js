@@ -8,13 +8,16 @@ export default async function handler(req,res){
  if(!secret||secret.length<24||!git)return res.status(503).json({error:'Configura las credenciales privadas del panel.'});
  if(!timingSafeEqual(digest(req.headers.authorization||''),digest('Bearer '+secret)))return res.status(401).json({error:'Acceso incorrecto'});
  try{
- const {target,base64}=typeof req.body==='string'?JSON.parse(req.body):req.body||{};
- if(!targets.has(target)||typeof base64!=='string'||base64.length>2800000||!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))return res.status(400).json({error:'Archivo o destino inválido (máximo 2 MB comprimido).'});
+ const {target,base64,kind='image'}=typeof req.body==='string'?JSON.parse(req.body):req.body||{};
+ if(!targets.has(target)||!['image','video/mp4','video/webm'].includes(kind)||(target==='inicio'&&kind!=='image')||typeof base64!=='string'||base64.length>2800000||!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))return res.status(400).json({error:'Archivo o destino inválido (máximo 2 MB comprimido).'});
  const bytes=Buffer.from(base64,'base64');
- if(bytes.length<4||bytes.length>2000000||bytes[0]!==255||bytes[1]!==216||bytes[2]!==255||bytes[bytes.length-2]!==255||bytes[bytes.length-1]!==217)return res.status(400).json({error:'Solo se admiten imágenes JPEG procesadas por el panel.'});
- const path=target+'/'+randomUUID()+'.jpg';
- const r=await fetch('https://api.github.com/repos/Yamilethklu/peinado_express/contents/public/uploads/'+path,{method:'PUT',headers:{Authorization:'Bearer '+git,Accept:'application/vnd.github+json','User-Agent':'peinado-express-admin','X-GitHub-Api-Version':'2022-11-28','Content-Type':'application/json'},body:JSON.stringify({message:'Cargar fotografía '+target,content:bytes.toString('base64'),branch:'main'})});
+ const image=kind==='image',mp4=kind==='video/mp4',webm=kind==='video/webm';
+ if(bytes.length<12||bytes.length>2000000)return res.status(400).json({error:'Máximo 2 MB por archivo procesado.'});
+ const valid=image?bytes[0]===255&&bytes[1]===216&&bytes[2]===255&&bytes[bytes.length-2]===255&&bytes[bytes.length-1]===217:mp4?bytes.toString('ascii',4,8)==='ftyp':webm&&bytes.subarray(0,4).equals(Buffer.from([0x1a,0x45,0xdf,0xa3]));
+ if(!valid)return res.status(400).json({error:'Formato de archivo inválido.'});
+ const path=target+'/'+randomUUID()+'.'+(image?'jpg':mp4?'mp4':'webm');
+ const r=await fetch('https://api.github.com/repos/Yamilethklu/peinado_express/contents/public/uploads/'+path,{method:'PUT',headers:{Authorization:'Bearer '+git,Accept:'application/vnd.github+json','User-Agent':'peinado-express-admin','X-GitHub-Api-Version':'2022-11-28','Content-Type':'application/json'},body:JSON.stringify({message:'Cargar multimedia '+target,content:bytes.toString('base64'),branch:'main'})});
  if(!r.ok)return res.status(502).json({error:'GitHub rechazó la carga. Revisa permisos del token.'});
  return res.status(201).json({src:'/assets/uploads/'+path});
- }catch{return res.status(502).json({error:'No se pudo cargar la fotografía.'})}
+ }catch{return res.status(502).json({error:'No se pudo cargar el archivo.'})}
 }

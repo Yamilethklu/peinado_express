@@ -3,7 +3,7 @@ const repo='https://api.github.com/repos/Yamilethklu/peinado_express/contents/sr
 const digest=s=>createHash('sha256').update(s).digest();
 const slugs=['coatepec','xalapa-araucarias','xalapa-avila-camacho','xalapa-cumbres','veracruz','merida'];
 const https=s=>{try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password}catch{return false}};
-const mediaURL=s=>https(s)||(typeof s==='string'&&/^\/assets\/uploads\/(?:coatepec|xalapa-araucarias|xalapa-avila-camacho|xalapa-cumbres|veracruz|merida|inicio|dias|eventos)\/[a-f0-9-]{36}\.jpg$/.test(s));
+const mediaURL=s=>https(s)||(typeof s==='string'&&/^\/assets\/uploads\/(?:coatepec|xalapa-araucarias|xalapa-avila-camacho|xalapa-cumbres|veracruz|merida|inicio|dias|eventos)\/[a-f0-9-]{36}\.(?:jpg|mp4|webm)$/.test(s));
 const fb=s=>{try{const u=new URL(s);return u.protocol==='https:'&&['facebook.com','www.facebook.com','m.facebook.com'].includes(u.hostname)&&!u.username&&!u.password}catch{return false}};
 function validate(d){if(!d||!Array.isArray(d.branches)||d.branches.length!==6||new Set(d.branches.map(b=>b.slug)).size!==6||!slugs.every(s=>d.branches.some(b=>b.slug===s)))throw Error('Se requieren las seis sucursales originales.');
  if(!fb(d.facebook)||!(/^(52\d{10})?$/.test(d.callCenter)))throw Error('Revisa Facebook general o Call Center.');
