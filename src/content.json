@@ -1,6 +1,6 @@
 {
   "facebook": "https://www.facebook.com/PeinadoExpressXal",
-  "callCenter": "",
+  "callCenter": "522282361298",
   "branches": [
     {
       "slug": "coatepec",
@@ -10,18 +10,18 @@
       "phone": "2281290002",
       "hours": "Lunes a viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/PeinadoExpressXal",
-      "whatsapp": "",
+      "whatsapp": "522281457847",
       "parking": false,
       "services": [
         {
           "category": "Corte y peinado",
           "name": "Dama",
-          "price": null
+          "price": 300
         },
         {
           "category": "Corte y peinado",
           "name": "Caballero",
-          "price": null
+          "price": 220
         },
         {
           "category": "Corte y peinado",
@@ -41,7 +41,42 @@
         {
           "category": "Corte y peinado",
           "name": "Peinados para eventos",
-          "price": null
+          "price": 800
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado",
+          "price": 450,
+          "priceNote": "Según modelo y largo"
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Planchado o moldeado",
+          "price": 195,
+          "priceMax": 350
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Rizos y ondas",
+          "price": 190,
+          "priceMax": 420
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado elaborado",
+          "price": 420,
+          "priceMax": 650
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado novia, XV años o graduación",
+          "price": 950
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Permanente caballero",
+          "price": 500,
+          "priceNote": "Desde"
         },
         {
           "category": "Color y efectos",
@@ -79,6 +114,12 @@
           "price": null
         },
         {
+          "category": "Color y efectos",
+          "name": "Tinte / color",
+          "price": 425,
+          "priceNote": "Incluye referencias de rayos, tinte, retoque y matiz; cotizar técnica específica"
+        },
+        {
           "category": "Keratinas y alaciados",
           "name": "Keratina sin formol",
           "price": null
@@ -94,6 +135,17 @@
           "price": null
         },
         {
+          "category": "Keratinas y alaciados",
+          "name": "Keratinas (vegana o alemana)",
+          "price": 1200
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina rizos",
+          "price": 700,
+          "priceNote": "Desde"
+        },
+        {
           "category": "Terapias capilares",
           "name": "Hidratación",
           "price": null
@@ -106,12 +158,14 @@
         {
           "category": "Terapias capilares",
           "name": "Mucota",
-          "price": null
+          "price": 550,
+          "priceMax": 1850
         },
         {
           "category": "Terapias capilares",
           "name": "Moroccanoil",
-          "price": null
+          "price": 500,
+          "priceMax": 1890
         },
         {
           "category": "Terapias capilares",
@@ -121,7 +175,36 @@
         {
           "category": "Terapias capilares",
           "name": "Oyster",
-          "price": null
+          "price": 380,
+          "priceMax": 640
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias capilares",
+          "price": 240
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapia flash",
+          "price": 170,
+          "priceMax": 350
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias intensivas",
+          "price": 490
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias intensivas según tratamiento",
+          "price": 450,
+          "priceMax": 850
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Células madre",
+          "price": 450,
+          "priceMax": 1350
         },
         {
           "category": "Extensiones",
@@ -146,32 +229,91 @@
         {
           "category": "Uñas",
           "name": "Soft Gel",
-          "price": null
+          "price": 320
         },
         {
           "category": "Uñas",
           "name": "Decoración",
+          "price": 35,
+          "priceMax": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish y uñas",
+          "price": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure spa",
+          "price": 190
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure spa",
+          "price": 340
+        },
+        {
+          "category": "Uñas",
+          "name": "Decoración por uña",
+          "price": 15,
+          "priceNote": "Desde"
+        },
+        {
+          "category": "Uñas",
+          "name": "Tratamiento Onicoplastia",
           "price": null
         },
         {
           "category": "Maquillaje y novias",
           "name": "Maquillaje social",
-          "price": null
+          "price": 890
         },
         {
           "category": "Maquillaje y novias",
           "name": "Peinado y maquillaje para eventos",
-          "price": null
+          "price": 1350
         },
         {
           "category": "Maquillaje y novias",
           "name": "Paquete de novia",
-          "price": null
+          "price": 1990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje completo con pestañas",
+          "price": 890
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje aerógrafo con pestañas",
+          "price": 990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Paquete XV años",
+          "price": 1990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Lifting de pestañas",
+          "price": 350
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Microblaiding",
+          "price": 2500,
+          "priceNote": "Catálogo indica retoque gratis"
         },
         {
           "category": "Depilación",
           "name": "Depilación europea",
-          "price": null
+          "price": 115
+        },
+        {
+          "category": "Depilación",
+          "name": "Paquetes de depilación",
+          "price": 320,
+          "priceNote": "Desde"
         },
         {
           "category": "Spa y masajes",
@@ -209,18 +351,18 @@
       "phone": "2288136374",
       "hours": "Lunes a viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/PeinadoExpressXal",
-      "whatsapp": "",
+      "whatsapp": "522281493151",
       "parking": true,
       "services": [
         {
           "category": "Corte y peinado",
           "name": "Dama",
-          "price": null
+          "price": 300
         },
         {
           "category": "Corte y peinado",
           "name": "Caballero",
-          "price": null
+          "price": 220
         },
         {
           "category": "Corte y peinado",
@@ -240,7 +382,42 @@
         {
           "category": "Corte y peinado",
           "name": "Peinados para eventos",
-          "price": null
+          "price": 800
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado",
+          "price": 450,
+          "priceNote": "Según modelo y largo"
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Planchado o moldeado",
+          "price": 195,
+          "priceMax": 350
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Rizos y ondas",
+          "price": 190,
+          "priceMax": 420
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado elaborado",
+          "price": 420,
+          "priceMax": 650
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado novia, XV años o graduación",
+          "price": 950
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Permanente caballero",
+          "price": 500,
+          "priceNote": "Desde"
         },
         {
           "category": "Color y efectos",
@@ -278,6 +455,12 @@
           "price": null
         },
         {
+          "category": "Color y efectos",
+          "name": "Tinte / color",
+          "price": 425,
+          "priceNote": "Incluye referencias de rayos, tinte, retoque y matiz; cotizar técnica específica"
+        },
+        {
           "category": "Keratinas y alaciados",
           "name": "Keratina sin formol",
           "price": null
@@ -293,6 +476,17 @@
           "price": null
         },
         {
+          "category": "Keratinas y alaciados",
+          "name": "Keratinas (vegana o alemana)",
+          "price": 1200
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina rizos",
+          "price": 700,
+          "priceNote": "Desde"
+        },
+        {
           "category": "Terapias capilares",
           "name": "Hidratación",
           "price": null
@@ -305,12 +499,14 @@
         {
           "category": "Terapias capilares",
           "name": "Mucota",
-          "price": null
+          "price": 550,
+          "priceMax": 1850
         },
         {
           "category": "Terapias capilares",
           "name": "Moroccanoil",
-          "price": null
+          "price": 500,
+          "priceMax": 1890
         },
         {
           "category": "Terapias capilares",
@@ -320,7 +516,36 @@
         {
           "category": "Terapias capilares",
           "name": "Oyster",
-          "price": null
+          "price": 380,
+          "priceMax": 640
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias capilares",
+          "price": 240
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapia flash",
+          "price": 170,
+          "priceMax": 350
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias intensivas",
+          "price": 490
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias intensivas según tratamiento",
+          "price": 450,
+          "priceMax": 850
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Células madre",
+          "price": 450,
+          "priceMax": 1350
         },
         {
           "category": "Extensiones",
@@ -345,32 +570,91 @@
         {
           "category": "Uñas",
           "name": "Soft Gel",
-          "price": null
+          "price": 320
         },
         {
           "category": "Uñas",
           "name": "Decoración",
+          "price": 35,
+          "priceMax": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish y uñas",
+          "price": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure spa",
+          "price": 190
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure spa",
+          "price": 340
+        },
+        {
+          "category": "Uñas",
+          "name": "Decoración por uña",
+          "price": 15,
+          "priceNote": "Desde"
+        },
+        {
+          "category": "Uñas",
+          "name": "Tratamiento Onicoplastia",
           "price": null
         },
         {
           "category": "Maquillaje y novias",
           "name": "Maquillaje social",
-          "price": null
+          "price": 890
         },
         {
           "category": "Maquillaje y novias",
           "name": "Peinado y maquillaje para eventos",
-          "price": null
+          "price": 1350
         },
         {
           "category": "Maquillaje y novias",
           "name": "Paquete de novia",
-          "price": null
+          "price": 1990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje completo con pestañas",
+          "price": 890
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje aerógrafo con pestañas",
+          "price": 990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Paquete XV años",
+          "price": 1990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Lifting de pestañas",
+          "price": 350
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Microblaiding",
+          "price": 2500,
+          "priceNote": "Catálogo indica retoque gratis"
         },
         {
           "category": "Depilación",
           "name": "Depilación europea",
-          "price": null
+          "price": 115
+        },
+        {
+          "category": "Depilación",
+          "name": "Paquetes de depilación",
+          "price": 320,
+          "priceNote": "Desde"
         },
         {
           "category": "Spa y masajes",
@@ -408,18 +692,18 @@
       "phone": "2288148920",
       "hours": "Lunes a viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/PeinadoExpressXal",
-      "whatsapp": "",
+      "whatsapp": "522281585678",
       "parking": false,
       "services": [
         {
           "category": "Corte y peinado",
           "name": "Dama",
-          "price": null
+          "price": 300
         },
         {
           "category": "Corte y peinado",
           "name": "Caballero",
-          "price": null
+          "price": 220
         },
         {
           "category": "Corte y peinado",
@@ -439,7 +723,42 @@
         {
           "category": "Corte y peinado",
           "name": "Peinados para eventos",
-          "price": null
+          "price": 800
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado",
+          "price": 450,
+          "priceNote": "Según modelo y largo"
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Planchado o moldeado",
+          "price": 195,
+          "priceMax": 350
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Rizos y ondas",
+          "price": 190,
+          "priceMax": 420
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado elaborado",
+          "price": 420,
+          "priceMax": 650
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado novia, XV años o graduación",
+          "price": 950
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Permanente caballero",
+          "price": 500,
+          "priceNote": "Desde"
         },
         {
           "category": "Color y efectos",
@@ -477,6 +796,12 @@
           "price": null
         },
         {
+          "category": "Color y efectos",
+          "name": "Tinte / color",
+          "price": 425,
+          "priceNote": "Incluye referencias de rayos, tinte, retoque y matiz; cotizar técnica específica"
+        },
+        {
           "category": "Keratinas y alaciados",
           "name": "Keratina sin formol",
           "price": null
@@ -492,6 +817,17 @@
           "price": null
         },
         {
+          "category": "Keratinas y alaciados",
+          "name": "Keratinas (vegana o alemana)",
+          "price": 1200
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina rizos",
+          "price": 700,
+          "priceNote": "Desde"
+        },
+        {
           "category": "Terapias capilares",
           "name": "Hidratación",
           "price": null
@@ -504,12 +840,14 @@
         {
           "category": "Terapias capilares",
           "name": "Mucota",
-          "price": null
+          "price": 550,
+          "priceMax": 1850
         },
         {
           "category": "Terapias capilares",
           "name": "Moroccanoil",
-          "price": null
+          "price": 500,
+          "priceMax": 1890
         },
         {
           "category": "Terapias capilares",
@@ -519,7 +857,36 @@
         {
           "category": "Terapias capilares",
           "name": "Oyster",
-          "price": null
+          "price": 380,
+          "priceMax": 640
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias capilares",
+          "price": 240
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapia flash",
+          "price": 170,
+          "priceMax": 350
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias intensivas",
+          "price": 490
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias intensivas según tratamiento",
+          "price": 450,
+          "priceMax": 850
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Células madre",
+          "price": 450,
+          "priceMax": 1350
         },
         {
           "category": "Extensiones",
@@ -544,32 +911,91 @@
         {
           "category": "Uñas",
           "name": "Soft Gel",
-          "price": null
+          "price": 320
         },
         {
           "category": "Uñas",
           "name": "Decoración",
+          "price": 35,
+          "priceMax": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish y uñas",
+          "price": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure spa",
+          "price": 190
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure spa",
+          "price": 340
+        },
+        {
+          "category": "Uñas",
+          "name": "Decoración por uña",
+          "price": 15,
+          "priceNote": "Desde"
+        },
+        {
+          "category": "Uñas",
+          "name": "Tratamiento Onicoplastia",
           "price": null
         },
         {
           "category": "Maquillaje y novias",
           "name": "Maquillaje social",
-          "price": null
+          "price": 890
         },
         {
           "category": "Maquillaje y novias",
           "name": "Peinado y maquillaje para eventos",
-          "price": null
+          "price": 1350
         },
         {
           "category": "Maquillaje y novias",
           "name": "Paquete de novia",
-          "price": null
+          "price": 1990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje completo con pestañas",
+          "price": 890
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje aerógrafo con pestañas",
+          "price": 990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Paquete XV años",
+          "price": 1990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Lifting de pestañas",
+          "price": 350
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Microblaiding",
+          "price": 2500,
+          "priceNote": "Catálogo indica retoque gratis"
         },
         {
           "category": "Depilación",
           "name": "Depilación europea",
-          "price": null
+          "price": 115
+        },
+        {
+          "category": "Depilación",
+          "name": "Paquetes de depilación",
+          "price": 320,
+          "priceNote": "Desde"
         },
         {
           "category": "Spa y masajes",
@@ -607,18 +1033,18 @@
       "phone": "2286885130",
       "hours": "Lunes a viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/pages/Peinado-Express-Cumbres/1553295174973291",
-      "whatsapp": "",
+      "whatsapp": "522282191185",
       "parking": false,
       "services": [
         {
           "category": "Corte y peinado",
           "name": "Dama",
-          "price": null
+          "price": 300
         },
         {
           "category": "Corte y peinado",
           "name": "Caballero",
-          "price": null
+          "price": 220
         },
         {
           "category": "Corte y peinado",
@@ -638,7 +1064,42 @@
         {
           "category": "Corte y peinado",
           "name": "Peinados para eventos",
-          "price": null
+          "price": 800
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado",
+          "price": 450,
+          "priceNote": "Según modelo y largo"
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Planchado o moldeado",
+          "price": 195,
+          "priceMax": 350
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Rizos y ondas",
+          "price": 190,
+          "priceMax": 420
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado elaborado",
+          "price": 420,
+          "priceMax": 650
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado novia, XV años o graduación",
+          "price": 950
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Permanente caballero",
+          "price": 500,
+          "priceNote": "Desde"
         },
         {
           "category": "Color y efectos",
@@ -676,6 +1137,12 @@
           "price": null
         },
         {
+          "category": "Color y efectos",
+          "name": "Tinte / color",
+          "price": 425,
+          "priceNote": "Incluye referencias de rayos, tinte, retoque y matiz; cotizar técnica específica"
+        },
+        {
           "category": "Keratinas y alaciados",
           "name": "Keratina sin formol",
           "price": null
@@ -691,6 +1158,17 @@
           "price": null
         },
         {
+          "category": "Keratinas y alaciados",
+          "name": "Keratinas (vegana o alemana)",
+          "price": 1200
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina rizos",
+          "price": 700,
+          "priceNote": "Desde"
+        },
+        {
           "category": "Terapias capilares",
           "name": "Hidratación",
           "price": null
@@ -703,12 +1181,14 @@
         {
           "category": "Terapias capilares",
           "name": "Mucota",
-          "price": null
+          "price": 550,
+          "priceMax": 1850
         },
         {
           "category": "Terapias capilares",
           "name": "Moroccanoil",
-          "price": null
+          "price": 500,
+          "priceMax": 1890
         },
         {
           "category": "Terapias capilares",
@@ -718,7 +1198,36 @@
         {
           "category": "Terapias capilares",
           "name": "Oyster",
-          "price": null
+          "price": 380,
+          "priceMax": 640
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias capilares",
+          "price": 240
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapia flash",
+          "price": 170,
+          "priceMax": 350
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias intensivas",
+          "price": 490
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Terapias intensivas según tratamiento",
+          "price": 450,
+          "priceMax": 850
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Células madre",
+          "price": 450,
+          "priceMax": 1350
         },
         {
           "category": "Extensiones",
@@ -743,37 +1252,96 @@
         {
           "category": "Uñas",
           "name": "Soft Gel",
-          "price": null
+          "price": 320
         },
         {
           "category": "Uñas",
           "name": "Decoración",
+          "price": 35,
+          "priceMax": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish y uñas",
+          "price": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure spa",
+          "price": 190
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure spa",
+          "price": 340
+        },
+        {
+          "category": "Uñas",
+          "name": "Decoración por uña",
+          "price": 15,
+          "priceNote": "Desde"
+        },
+        {
+          "category": "Uñas",
+          "name": "Tratamiento Onicoplastia",
           "price": null
         },
         {
           "category": "Maquillaje y novias",
           "name": "Maquillaje social",
-          "price": null
+          "price": 890
         },
         {
           "category": "Maquillaje y novias",
           "name": "Peinado y maquillaje para eventos",
-          "price": null
+          "price": 1350
         },
         {
           "category": "Maquillaje y novias",
           "name": "Paquete de novia",
-          "price": null
+          "price": 1990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje completo con pestañas",
+          "price": 890
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje aerógrafo con pestañas",
+          "price": 990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Paquete XV años",
+          "price": 1990
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Lifting de pestañas",
+          "price": 350
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Microblaiding",
+          "price": 2500,
+          "priceNote": "Catálogo indica retoque gratis"
         },
         {
           "category": "Depilación",
           "name": "Depilación europea",
-          "price": null
+          "price": 115
         },
         {
           "category": "Depilación",
           "name": "Depilación láser",
-          "price": null
+          "price": 325
+        },
+        {
+          "category": "Depilación",
+          "name": "Paquetes de depilación",
+          "price": 320,
+          "priceNote": "Desde"
         },
         {
           "category": "Spa y masajes",
@@ -811,13 +1379,13 @@
       "phone": "2293656633",
       "hours": "Lunes a sábado 8:00–20:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/profile.php?id=100092015439308",
-      "whatsapp": "",
+      "whatsapp": "522293656633",
       "parking": false,
       "services": [
         {
           "category": "Corte y peinado",
           "name": "Dama",
-          "price": null
+          "price": 395
         },
         {
           "category": "Corte y peinado",
@@ -843,6 +1411,17 @@
           "category": "Corte y peinado",
           "name": "Peinados para eventos",
           "price": null
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado",
+          "price": 550,
+          "priceNote": "Desde; según modelo y largo"
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Promoción caballero (tinte + corte gratis)",
+          "price": 285
         },
         {
           "category": "Color y efectos",
@@ -890,6 +1469,21 @@
           "price": null
         },
         {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina alemana",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina y corte",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Alaciado",
+          "price": null
+        },
+        {
           "category": "Terapias capilares",
           "name": "Hidratación",
           "price": null
@@ -917,6 +1511,16 @@
         {
           "category": "Terapias capilares",
           "name": "Oyster",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Manzanoterapia",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Restauración capilar",
           "price": null
         },
         {
@@ -950,6 +1554,36 @@
           "price": null
         },
         {
+          "category": "Uñas",
+          "name": "Uñas",
+          "price": 400
+        },
+        {
+          "category": "Uñas",
+          "name": "Jelly (pedicure)",
+          "price": 395
+        },
+        {
+          "category": "Uñas",
+          "name": "Gelish",
+          "price": 160
+        },
+        {
+          "category": "Uñas",
+          "name": "Paquete pedicure + cambio de gel",
+          "price": 645
+        },
+        {
+          "category": "Uñas",
+          "name": "Uñas Gel Tip",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Onicomicosis",
+          "price": null
+        },
+        {
           "category": "Maquillaje y novias",
           "name": "Maquillaje social",
           "price": null
@@ -962,6 +1596,17 @@
         {
           "category": "Maquillaje y novias",
           "name": "Paquete de novia",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje HD",
+          "price": 1100,
+          "priceNote": "Descripción del catálogo: desde $920"
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Peinado y maquillaje de bodas",
           "price": null
         },
         {
@@ -996,7 +1641,7 @@
         "ubicacion": [],
         "contacto": []
       },
-      "instagram": "https://www.instagram.com/peinado_express_xalapa/"
+      "instagram": "https://www.instagram.com/peinado_express_veracruz/"
     },
     {
       "slug": "merida",
@@ -1006,7 +1651,7 @@
       "phone": "9995066917",
       "hours": "Lunes a sábado 9:00–19:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/profile.php?id=61576959045631",
-      "whatsapp": "",
+      "whatsapp": "529995066917",
       "parking": false,
       "services": [
         {
@@ -1037,6 +1682,21 @@
         {
           "category": "Corte y peinado",
           "name": "Peinados para eventos",
+          "price": null
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Corte de cabello rizado dama",
+          "price": 450
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Corte de cabello rizado caballero",
+          "price": 300
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Peinado social",
           "price": null
         },
         {
@@ -1150,6 +1810,11 @@
           "price": null
         },
         {
+          "category": "Uñas",
+          "name": "Diseños y efectos",
+          "price": 10
+        },
+        {
           "category": "Maquillaje y novias",
           "name": "Maquillaje social",
           "price": null
@@ -1165,9 +1830,24 @@
           "price": null
         },
         {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje (aerógrafo y normal)",
+          "price": 850
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Cejas",
+          "price": null
+        },
+        {
           "category": "Depilación",
           "name": "Depilación europea (rostro y brazos)",
           "price": null
+        },
+        {
+          "category": "Depilación",
+          "name": "Depilación roll-on (rostro y brazos)",
+          "price": 200
         }
       ],
       "photos": [],
