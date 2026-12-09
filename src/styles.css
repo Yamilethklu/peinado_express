@@ -19,3 +19,5 @@ body{background:#fff url('decor.svg') repeat;background-size:640px 480px}main{ba
 
 /* Contornos plateados sobre la identidad nude */
 body{background-color:#F3E5DC;background-image:url('decor.svg');background-repeat:repeat;background-size:640px 480px}header{background:rgba(243,229,220,.86)}main{background:transparent}.intro,.campaign,.branch-heading,.branch-gallery,.price-section{background:rgba(255,250,246,.92)}.slogan{background:rgba(255,250,246,.94)}.is-loading .welcome{background:#F3E5DC url('decor.svg') repeat;background-size:640px 480px}.service-square summary{border-radius:0}.service-detail strong{font-weight:600}
+
+.social-instagram{display:inline-block;border:1px solid #692B40;border-radius:25px;padding:10px 17px;background:linear-gradient(135deg,#692B40,#a15c76);color:#FFFAF6;text-decoration:none;font-size:.85rem;font-weight:700}.social-instagram:hover{background:#692B40}.social-instagram:focus-visible{outline:3px solid #DDB7BC;outline-offset:3px}
