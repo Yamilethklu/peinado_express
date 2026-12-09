@@ -14,35 +14,178 @@
       "parking": false,
       "services": [
         {
-          "name": "Corte de cabello",
+          "category": "Corte y peinado",
+          "name": "Dama",
           "price": null
         },
         {
-          "name": "Coloración y balayage",
+          "category": "Corte y peinado",
+          "name": "Caballero",
           "price": null
         },
         {
-          "name": "Peinados",
+          "category": "Corte y peinado",
+          "name": "Infantil",
           "price": null
         },
         {
-          "name": "Maquillaje",
+          "category": "Corte y peinado",
+          "name": "Secado",
           "price": null
         },
         {
-          "name": "Tratamientos capilares",
+          "category": "Corte y peinado",
+          "name": "Estilizado",
           "price": null
         },
         {
-          "name": "Manicura y pedicura",
+          "category": "Corte y peinado",
+          "name": "Peinados para eventos",
           "price": null
         },
         {
-          "name": "Depilación",
+          "category": "Color y efectos",
+          "name": "Coloración italiana",
           "price": null
         },
         {
-          "name": "Barbería",
+          "category": "Color y efectos",
+          "name": "Sin amoniaco",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Retoque de raíz",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cobertura de canas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Balayage",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Mechas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cambio de look",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina sin formol",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina biomimética",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Boto Keratina",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Hidratación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Reparación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Mucota",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Moroccanoil",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Olaplex",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Oyster",
+          "price": null
+        },
+        {
+          "category": "Extensiones",
+          "name": "Extensiones SHE con queratina italiana",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Jelly",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Soft Gel",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Decoración",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje social",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Peinado y maquillaje para eventos",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Paquete de novia",
+          "price": null
+        },
+        {
+          "category": "Depilación",
+          "name": "Depilación europea",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje relajante",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje descontracturante",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje con piedras calientes",
           "price": null
         }
       ],
@@ -70,35 +213,178 @@
       "parking": true,
       "services": [
         {
-          "name": "Corte de cabello",
+          "category": "Corte y peinado",
+          "name": "Dama",
           "price": null
         },
         {
-          "name": "Coloración y balayage",
+          "category": "Corte y peinado",
+          "name": "Caballero",
           "price": null
         },
         {
-          "name": "Peinados",
+          "category": "Corte y peinado",
+          "name": "Infantil",
           "price": null
         },
         {
-          "name": "Maquillaje",
+          "category": "Corte y peinado",
+          "name": "Secado",
           "price": null
         },
         {
-          "name": "Tratamientos capilares",
+          "category": "Corte y peinado",
+          "name": "Estilizado",
           "price": null
         },
         {
-          "name": "Manicura y pedicura",
+          "category": "Corte y peinado",
+          "name": "Peinados para eventos",
           "price": null
         },
         {
-          "name": "Depilación",
+          "category": "Color y efectos",
+          "name": "Coloración italiana",
           "price": null
         },
         {
-          "name": "Barbería",
+          "category": "Color y efectos",
+          "name": "Sin amoniaco",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Retoque de raíz",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cobertura de canas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Balayage",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Mechas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cambio de look",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina sin formol",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina biomimética",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Boto Keratina",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Hidratación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Reparación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Mucota",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Moroccanoil",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Olaplex",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Oyster",
+          "price": null
+        },
+        {
+          "category": "Extensiones",
+          "name": "Extensiones SHE con queratina italiana",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Jelly",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Soft Gel",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Decoración",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje social",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Peinado y maquillaje para eventos",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Paquete de novia",
+          "price": null
+        },
+        {
+          "category": "Depilación",
+          "name": "Depilación europea",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje relajante",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje descontracturante",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje con piedras calientes",
           "price": null
         }
       ],
@@ -126,35 +412,178 @@
       "parking": false,
       "services": [
         {
-          "name": "Corte de cabello",
+          "category": "Corte y peinado",
+          "name": "Dama",
           "price": null
         },
         {
-          "name": "Coloración y balayage",
+          "category": "Corte y peinado",
+          "name": "Caballero",
           "price": null
         },
         {
-          "name": "Peinados",
+          "category": "Corte y peinado",
+          "name": "Infantil",
           "price": null
         },
         {
-          "name": "Maquillaje",
+          "category": "Corte y peinado",
+          "name": "Secado",
           "price": null
         },
         {
-          "name": "Tratamientos capilares",
+          "category": "Corte y peinado",
+          "name": "Estilizado",
           "price": null
         },
         {
-          "name": "Manicura y pedicura",
+          "category": "Corte y peinado",
+          "name": "Peinados para eventos",
           "price": null
         },
         {
-          "name": "Depilación",
+          "category": "Color y efectos",
+          "name": "Coloración italiana",
           "price": null
         },
         {
-          "name": "Barbería",
+          "category": "Color y efectos",
+          "name": "Sin amoniaco",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Retoque de raíz",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cobertura de canas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Balayage",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Mechas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cambio de look",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina sin formol",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina biomimética",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Boto Keratina",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Hidratación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Reparación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Mucota",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Moroccanoil",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Olaplex",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Oyster",
+          "price": null
+        },
+        {
+          "category": "Extensiones",
+          "name": "Extensiones SHE con queratina italiana",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Jelly",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Soft Gel",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Decoración",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje social",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Peinado y maquillaje para eventos",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Paquete de novia",
+          "price": null
+        },
+        {
+          "category": "Depilación",
+          "name": "Depilación europea",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje relajante",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje descontracturante",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje con piedras calientes",
           "price": null
         }
       ],
@@ -182,35 +611,183 @@
       "parking": false,
       "services": [
         {
-          "name": "Corte de cabello",
+          "category": "Corte y peinado",
+          "name": "Dama",
           "price": null
         },
         {
-          "name": "Coloración y balayage",
+          "category": "Corte y peinado",
+          "name": "Caballero",
           "price": null
         },
         {
-          "name": "Peinados",
+          "category": "Corte y peinado",
+          "name": "Infantil",
           "price": null
         },
         {
-          "name": "Maquillaje",
+          "category": "Corte y peinado",
+          "name": "Secado",
           "price": null
         },
         {
-          "name": "Tratamientos capilares",
+          "category": "Corte y peinado",
+          "name": "Estilizado",
           "price": null
         },
         {
-          "name": "Manicura y pedicura",
+          "category": "Corte y peinado",
+          "name": "Peinados para eventos",
           "price": null
         },
         {
-          "name": "Depilación",
+          "category": "Color y efectos",
+          "name": "Coloración italiana",
           "price": null
         },
         {
-          "name": "Barbería",
+          "category": "Color y efectos",
+          "name": "Sin amoniaco",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Retoque de raíz",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cobertura de canas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Balayage",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Mechas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cambio de look",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina sin formol",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina biomimética",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Boto Keratina",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Hidratación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Reparación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Mucota",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Moroccanoil",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Olaplex",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Oyster",
+          "price": null
+        },
+        {
+          "category": "Extensiones",
+          "name": "Extensiones SHE con queratina italiana",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Jelly",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Soft Gel",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Decoración",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje social",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Peinado y maquillaje para eventos",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Paquete de novia",
+          "price": null
+        },
+        {
+          "category": "Depilación",
+          "name": "Depilación europea",
+          "price": null
+        },
+        {
+          "category": "Depilación",
+          "name": "Depilación láser",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje relajante",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje descontracturante",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje con piedras calientes",
           "price": null
         }
       ],
@@ -238,35 +815,173 @@
       "parking": false,
       "services": [
         {
-          "name": "Corte de cabello",
+          "category": "Corte y peinado",
+          "name": "Dama",
           "price": null
         },
         {
-          "name": "Coloración y balayage",
+          "category": "Corte y peinado",
+          "name": "Caballero",
           "price": null
         },
         {
-          "name": "Peinados",
+          "category": "Corte y peinado",
+          "name": "Infantil",
           "price": null
         },
         {
-          "name": "Maquillaje",
+          "category": "Corte y peinado",
+          "name": "Secado",
           "price": null
         },
         {
-          "name": "Tratamientos capilares",
+          "category": "Corte y peinado",
+          "name": "Estilizado",
           "price": null
         },
         {
-          "name": "Manicura y pedicura",
+          "category": "Corte y peinado",
+          "name": "Peinados para eventos",
           "price": null
         },
         {
-          "name": "Depilación",
+          "category": "Color y efectos",
+          "name": "Coloración italiana",
           "price": null
         },
         {
-          "name": "Barbería",
+          "category": "Color y efectos",
+          "name": "Sin amoniaco",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Retoque de raíz",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cobertura de canas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Balayage",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Mechas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cambio de look",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina sin formol",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Boto Keratina",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Hidratación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Reparación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Mucota",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Moroccanoil",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Olaplex",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Oyster",
+          "price": null
+        },
+        {
+          "category": "Extensiones",
+          "name": "Extensiones SHE con queratina italiana",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Jelly",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Soft Gel",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Decoración",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje social",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Peinado y maquillaje para eventos",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Paquete de novia",
+          "price": null
+        },
+        {
+          "category": "Depilación",
+          "name": "Depilación europea",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje relajante",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje descontracturante",
+          "price": null
+        },
+        {
+          "category": "Spa y masajes",
+          "name": "Masaje con piedras calientes",
           "price": null
         }
       ],
@@ -294,31 +1009,163 @@
       "parking": false,
       "services": [
         {
-          "name": "Corte de cabello",
+          "category": "Corte y peinado",
+          "name": "Dama",
           "price": null
         },
         {
-          "name": "Coloración y balayage",
+          "category": "Corte y peinado",
+          "name": "Caballero",
           "price": null
         },
         {
-          "name": "Peinados",
+          "category": "Corte y peinado",
+          "name": "Infantil",
           "price": null
         },
         {
-          "name": "Maquillaje",
+          "category": "Corte y peinado",
+          "name": "Secado",
           "price": null
         },
         {
-          "name": "Tratamientos capilares",
+          "category": "Corte y peinado",
+          "name": "Estilizado",
           "price": null
         },
         {
-          "name": "Manicura y pedicura",
+          "category": "Corte y peinado",
+          "name": "Peinados para eventos",
           "price": null
         },
         {
-          "name": "Barbería",
+          "category": "Color y efectos",
+          "name": "Coloración italiana",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Sin amoniaco",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Retoque de raíz",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cobertura de canas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Balayage",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Mechas",
+          "price": null
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Cambio de look",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina sin formol",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Brazilian Blowout",
+          "price": null
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Boto Keratina",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Hidratación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Reparación",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Mucota",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Moroccanoil",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Olaplex",
+          "price": null
+        },
+        {
+          "category": "Terapias capilares",
+          "name": "Oyster",
+          "price": null
+        },
+        {
+          "category": "Extensiones",
+          "name": "Extensiones SHE con queratina italiana",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Jelly",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Soft Gel",
+          "price": null
+        },
+        {
+          "category": "Uñas",
+          "name": "Decoración",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje social",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Peinado y maquillaje para eventos",
+          "price": null
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Paquete de novia",
+          "price": null
+        },
+        {
+          "category": "Depilación",
+          "name": "Depilación europea (rostro y brazos)",
           "price": null
         }
       ],
