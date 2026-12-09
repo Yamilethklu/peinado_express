@@ -1,0 +1,20 @@
+import {timingSafeEqual,createHash,randomUUID} from 'node:crypto';
+const digest=s=>createHash('sha256').update(s).digest();
+const targets=new Set(['coatepec','xalapa-araucarias','xalapa-avila-camacho','xalapa-cumbres','veracruz','merida','inicio','dias','eventos']);
+export default async function handler(req,res){
+ res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');
+ if(req.method!=='POST')return res.status(405).json({error:'Método no permitido'});
+ const secret=process.env.ADMIN_ACCESS_KEY,git=process.env.GITHUB_CONTENT_TOKEN;
+ if(!secret||secret.length<24||!git)return res.status(503).json({error:'Configura las credenciales privadas del panel.'});
+ if(!timingSafeEqual(digest(req.headers.authorization||''),digest('Bearer '+secret)))return res.status(401).json({error:'Acceso incorrecto'});
+ try{
+ const {target,base64}=typeof req.body==='string'?JSON.parse(req.body):req.body||{};
+ if(!targets.has(target)||typeof base64!=='string'||base64.length>2800000||!/^[A-Za-z0-9+/]+={0,2}$/.test(base64))return res.status(400).json({error:'Archivo o destino inválido (máximo 2 MB comprimido).'});
+ const bytes=Buffer.from(base64,'base64');
+ if(bytes.length<4||bytes.length>2000000||bytes[0]!==255||bytes[1]!==216||bytes[2]!==255||bytes[bytes.length-2]!==255||bytes[bytes.length-1]!==217)return res.status(400).json({error:'Solo se admiten imágenes JPEG procesadas por el panel.'});
+ const path=target+'/'+randomUUID()+'.jpg';
+ const r=await fetch('https://api.github.com/repos/Yamilethklu/peinado_express/contents/public/uploads/'+path,{method:'PUT',headers:{Authorization:'Bearer '+git,Accept:'application/vnd.github+json','User-Agent':'peinado-express-admin','X-GitHub-Api-Version':'2022-11-28','Content-Type':'application/json'},body:JSON.stringify({message:'Cargar fotografía '+target,content:bytes.toString('base64'),branch:'main'})});
+ if(!r.ok)return res.status(502).json({error:'GitHub rechazó la carga. Revisa permisos del token.'});
+ return res.status(201).json({src:'/assets/uploads/'+path});
+ }catch{return res.status(502).json({error:'No se pudo cargar la fotografía.'})}
+}
