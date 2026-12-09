@@ -1,3 +1,5 @@
 export const generalServices=["Corte y peinado","Color y efectos","Keratinas y alaciados","Terapias capilares","Extensiones","Uñas","Maquillaje y novias","Depilación","Spa y masajes"];
 export function recommend(branches,city,zone,service){const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();return branches.filter(b=>b.city===city&&(service==="Consulta general"||!generalServices.includes(service)|| (Array.isArray(b.categories)?b.categories.includes(service):service!=="Spa y masajes"||b.slug!=="merida"))).sort((a,b)=>{const z=norm(zone);return z?Number(norm(b.name+" "+b.address).includes(z))-Number(norm(a.name+" "+a.address).includes(z)):0})}
 export function waLink(number,message){return /^52\d{10}$/.test(number)? "https://wa.me/"+number+"?text="+encodeURIComponent(message):null}
+
+export function categoryId(category){return 'precio-'+String(category).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
