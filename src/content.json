@@ -6,7 +6,7 @@
       "slug": "coatepec",
       "name": "Coatepec",
       "city": "Coatepec",
-      "address": "Colón 9, Centro, Coatepec, Veracruz, México",
+      "address": "Colón 9, Centro, 91500 Coatepec, Veracruz, México",
       "phone": "2281290002",
       "hours": "Lunes 8:00–21:00 · Martes 8:00–21:00 · Miércoles 8:00–21:00 · Jueves 8:00–21:00 · Viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/PeinadoExpressXal",
@@ -15,119 +15,86 @@
       "services": [
         {
           "category": "Corte y peinado",
-          "name": "Dama",
-          "price": 300
+          "name": "Corte caballero",
+          "price": 220,
+          "priceNote": "Incluye shampoo y masaje."
         },
         {
           "category": "Corte y peinado",
-          "name": "Caballero",
-          "price": 220
+          "name": "Corte infantil hasta 10 años",
+          "price": 180
         },
         {
           "category": "Corte y peinado",
-          "name": "Infantil",
-          "price": null
+          "name": "Corte dama con planchado",
+          "price": 300,
+          "priceNote": "Desde. Incluye shampoo; varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Secado",
-          "price": null
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Estilizado",
-          "price": null
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Peinados para eventos",
-          "price": 800
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Peinado",
-          "price": 450,
-          "priceNote": "Según modelo y largo"
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Planchado o moldeado",
+          "name": "Planchado",
           "price": 195,
-          "priceMax": 350
+          "priceNote": "Desde. Varía según largo y abundancia."
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Moldeado, secado o brushing",
+          "price": 195,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
           "name": "Rizos y ondas",
-          "price": 190,
-          "priceMax": 420
+          "price": 230,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Peinado elaborado",
-          "price": 420,
-          "priceMax": 650
+          "name": "Rizos con tenaza",
+          "price": 310,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Peinado novia, XV años o graduación",
-          "price": 950
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Permanente caballero",
-          "price": 500,
-          "priceNote": "Desde"
+          "name": "Peinado recogido o semirrecogido",
+          "price": 550,
+          "priceNote": "Desde. Varía según complejidad, largo y abundancia."
         },
         {
           "category": "Color y efectos",
-          "name": "Coloración italiana",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Sin amoniaco",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Retoque de raíz",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Cobertura de canas",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Balayage",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Mechas",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Cambio de look",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Tinte / color",
+          "name": "Tinte",
           "price": 425,
-          "priceNote": "Incluye referencias de rayos, tinte, retoque y matiz; cotizar técnica específica"
+          "priceNote": "Desde. Retoque de un centímetro en cabello de abundancia promedio; cotizar según crecimiento, largo, abundancia y secado o planchado."
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Matiz",
+          "price": 320,
+          "priceNote": "Desde. Depende del largo y abundancia; secado o planchado se cotizan."
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Efectos de color, rayos, baby lights, balayage, ombré, falso crecimiento y mechas",
+          "price": 1700,
+          "priceNote": "Desde. Requiere valoración previa; cotización según complejidad, largo y abundancia."
         },
         {
           "category": "Keratinas y alaciados",
           "name": "Keratina sin formol",
-          "price": null
+          "price": null,
+          "priceNote": "Enriquecida con queratina hidrolizada, aminoácidos y vitaminas; ayuda a reducir frizz y mejorar brillo y manejabilidad."
         },
         {
           "category": "Keratinas y alaciados",
           "name": "Keratina biomimética",
-          "price": null
+          "price": 1500,
+          "priceNote": "Desde. Efecto espejo, libre de formol. Duración 2.5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina vegana",
+          "price": 1500,
+          "priceNote": "Desde. Reduce el frizz; consulta detalles y resultado esperado."
         },
         {
           "category": "Keratinas y alaciados",
@@ -135,15 +102,10 @@
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratinas (vegana o alemana)",
-          "price": 1200
-        },
-        {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina rizos",
-          "price": 700,
-          "priceNote": "Desde"
+          "category": "Terapias capilares",
+          "name": "Tratamiento capilar",
+          "price": null,
+          "priceNote": "Distintas marcas y terapias según las necesidades del cabello o cuero cabelludo. Consulta opciones con tu sucursal."
         },
         {
           "category": "Terapias capilares",
@@ -158,14 +120,12 @@
         {
           "category": "Terapias capilares",
           "name": "Mucota",
-          "price": 550,
-          "priceMax": 1850
+          "price": null
         },
         {
           "category": "Terapias capilares",
           "name": "Moroccanoil",
-          "price": 500,
-          "priceMax": 1890
+          "price": null
         },
         {
           "category": "Terapias capilares",
@@ -175,36 +135,7 @@
         {
           "category": "Terapias capilares",
           "name": "Oyster",
-          "price": 380,
-          "priceMax": 640
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias capilares",
-          "price": 240
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapia flash",
-          "price": 170,
-          "priceMax": 350
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias intensivas",
-          "price": 490
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias intensivas según tratamiento",
-          "price": 450,
-          "priceMax": 850
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Células madre",
-          "price": 450,
-          "priceMax": 1350
+          "price": null
         },
         {
           "category": "Extensiones",
@@ -213,13 +144,60 @@
         },
         {
           "category": "Uñas",
-          "name": "Manicure",
-          "price": null
+          "name": "Manicure Spa",
+          "price": 190
         },
         {
           "category": "Uñas",
-          "name": "Pedicure",
-          "price": null
+          "name": "Pedicure Spa",
+          "price": 340,
+          "priceNote": "Incluye microdermoabrasión, retiro de callosidades y pulido."
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish, Gelish o gel (aplicación)",
+          "price": 150,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish, Gelish o gel (remover y aplicar)",
+          "price": 230,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Rubber, calcio o vitamina",
+          "price": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Dipping más Gelish",
+          "price": 250
+        },
+        {
+          "category": "Uñas",
+          "name": "Uñas Gel Tip con Gelish, Polish o color",
+          "price": 320,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Uñas de acrílico",
+          "price": 350,
+          "priceNote": "Desde. Varía según tamaño; decoración se cotiza."
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure con acrílico medicado",
+          "price": 440,
+          "priceNote": "Desde. Incluye pedicure y tratamiento de onicoplastia de una uña."
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure con acrílico medicado",
+          "price": 290,
+          "priceNote": "Desde. Incluye manicure y tratamiento de una uña; cotizar según cantidad de uñas."
         },
         {
           "category": "Uñas",
@@ -228,92 +206,99 @@
         },
         {
           "category": "Uñas",
-          "name": "Soft Gel",
-          "price": 320
-        },
-        {
-          "category": "Uñas",
           "name": "Decoración",
-          "price": 35,
-          "priceMax": 150
-        },
-        {
-          "category": "Uñas",
-          "name": "Polish y uñas",
-          "price": 150
-        },
-        {
-          "category": "Uñas",
-          "name": "Manicure spa",
-          "price": 190
-        },
-        {
-          "category": "Uñas",
-          "name": "Pedicure spa",
-          "price": 340
-        },
-        {
-          "category": "Uñas",
-          "name": "Decoración por uña",
-          "price": 15,
-          "priceNote": "Desde"
-        },
-        {
-          "category": "Uñas",
-          "name": "Tratamiento Onicoplastia",
           "price": null
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje social",
-          "price": 890
+          "name": "Maquillaje HD",
+          "price": 890,
+          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas de tira y productos MAC de alta definición."
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Peinado y maquillaje para eventos",
-          "price": 1350
+          "name": "Maquillaje aerógrafo",
+          "price": 990,
+          "priceNote": "Alta definición, ultraligero y de larga duración, ideal para eventos."
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje de fantasía",
+          "price": 490,
+          "priceNote": "Desde. Varía según complejidad."
         },
         {
           "category": "Maquillaje y novias",
           "name": "Paquete de novia",
-          "price": 1990
+          "price": null
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje completo con pestañas",
-          "price": 890
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Maquillaje aerógrafo con pestañas",
-          "price": 990
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Paquete XV años",
-          "price": 1990
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Lifting de pestañas",
-          "price": 350
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Microblaiding",
-          "price": 2500,
-          "priceNote": "Catálogo indica retoque gratis"
+          "name": "Peinado y maquillaje para eventos",
+          "price": null
         },
         {
           "category": "Depilación",
-          "name": "Depilación europea",
+          "name": "Cera española · Ceja",
+          "price": 135
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Labio o bozo",
           "price": 115
         },
         {
           "category": "Depilación",
-          "name": "Paquetes de depilación",
-          "price": 320,
-          "priceNote": "Desde"
+          "name": "Cera española · Rostro",
+          "price": 320
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Axila",
+          "price": 150
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Media pierna",
+          "price": 195
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Pierna completa",
+          "price": 360
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Bikini",
+          "price": 200,
+          "priceNote": "Desde. Área fuera del traje de baño."
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Bikini brasileño",
+          "price": 330,
+          "priceNote": "Área completa."
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Planchado o laminado de ceja",
+          "price": 180
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Rizado o lifting de pestañas",
+          "price": 350
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Entintado de ceja",
+          "price": 180
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Microblading",
+          "price": 2500,
+          "priceNote": "Diseño previo con lápiz y técnica pelo a pelo; requiere retoque a los 30 días."
         },
         {
           "category": "Spa y masajes",
@@ -341,13 +326,22 @@
         "promociones": [],
         "ubicacion": [],
         "contacto": []
+      },
+      "reference": "Entre Zamora y Constitución.",
+      "parkingNote": "Sin estacionamiento propio.",
+      "extraPhones": [],
+      "categoryNotes": {
+        "Depilación": "Cera 100% natural de baja fusión, con producto pre y post depilatorio. Pregunta por paquetes y promociones.",
+        "Cejas y pestañas": "Pregunta por nuestros paquetes de mirada.",
+        "Uñas": "Utilizamos productos seguros para tu salud.",
+        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o keratinas anteriores."
       }
     },
     {
       "slug": "xalapa-araucarias",
       "name": "Xalapa Araucarias",
       "city": "Xalapa",
-      "address": "Av. Araucarias 73, piso 1, Inmecafe, Xalapa, Veracruz, México",
+      "address": "Av. Araucarias 73, piso 1, Inmecafe, 91067 Xalapa-Enríquez, Veracruz, México",
       "phone": "2288136374",
       "hours": "Lunes 8:00–21:00 · Martes 8:00–21:00 · Miércoles 8:00–21:00 · Jueves 8:00–21:00 · Viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/PeinadoExpressXal",
@@ -356,119 +350,86 @@
       "services": [
         {
           "category": "Corte y peinado",
-          "name": "Dama",
-          "price": 300
+          "name": "Corte caballero",
+          "price": 220,
+          "priceNote": "Incluye shampoo y masaje."
         },
         {
           "category": "Corte y peinado",
-          "name": "Caballero",
-          "price": 220
+          "name": "Corte infantil hasta 10 años",
+          "price": 180
         },
         {
           "category": "Corte y peinado",
-          "name": "Infantil",
-          "price": null
+          "name": "Corte dama con planchado",
+          "price": 300,
+          "priceNote": "Desde. Incluye shampoo; varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Secado",
-          "price": null
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Estilizado",
-          "price": null
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Peinados para eventos",
-          "price": 800
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Peinado",
-          "price": 450,
-          "priceNote": "Según modelo y largo"
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Planchado o moldeado",
+          "name": "Planchado",
           "price": 195,
-          "priceMax": 350
+          "priceNote": "Desde. Varía según largo y abundancia."
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Moldeado, secado o brushing",
+          "price": 195,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
           "name": "Rizos y ondas",
-          "price": 190,
-          "priceMax": 420
+          "price": 230,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Peinado elaborado",
-          "price": 420,
-          "priceMax": 650
+          "name": "Rizos con tenaza",
+          "price": 310,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Peinado novia, XV años o graduación",
-          "price": 950
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Permanente caballero",
-          "price": 500,
-          "priceNote": "Desde"
+          "name": "Peinado recogido o semirrecogido",
+          "price": 550,
+          "priceNote": "Desde. Varía según complejidad, largo y abundancia."
         },
         {
           "category": "Color y efectos",
-          "name": "Coloración italiana",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Sin amoniaco",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Retoque de raíz",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Cobertura de canas",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Balayage",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Mechas",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Cambio de look",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Tinte / color",
+          "name": "Tinte",
           "price": 425,
-          "priceNote": "Incluye referencias de rayos, tinte, retoque y matiz; cotizar técnica específica"
+          "priceNote": "Desde. Retoque de un centímetro en cabello de abundancia promedio; cotizar según crecimiento, largo, abundancia y secado o planchado."
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Matiz",
+          "price": 320,
+          "priceNote": "Desde. Depende del largo y abundancia; secado o planchado se cotizan."
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Efectos de color, rayos, baby lights, balayage, ombré, falso crecimiento y mechas",
+          "price": 1700,
+          "priceNote": "Desde. Requiere valoración previa; cotización según complejidad, largo y abundancia."
         },
         {
           "category": "Keratinas y alaciados",
           "name": "Keratina sin formol",
-          "price": null
+          "price": null,
+          "priceNote": "Enriquecida con queratina hidrolizada, aminoácidos y vitaminas; ayuda a reducir frizz y mejorar brillo y manejabilidad."
         },
         {
           "category": "Keratinas y alaciados",
           "name": "Keratina biomimética",
-          "price": null
+          "price": 1500,
+          "priceNote": "Desde. Efecto espejo, libre de formol. Duración 2.5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina vegana",
+          "price": 1500,
+          "priceNote": "Desde. Reduce el frizz; consulta detalles y resultado esperado."
         },
         {
           "category": "Keratinas y alaciados",
@@ -476,15 +437,10 @@
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratinas (vegana o alemana)",
-          "price": 1200
-        },
-        {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina rizos",
-          "price": 700,
-          "priceNote": "Desde"
+          "category": "Terapias capilares",
+          "name": "Tratamiento capilar",
+          "price": null,
+          "priceNote": "Distintas marcas y terapias según las necesidades del cabello o cuero cabelludo. Consulta opciones con tu sucursal."
         },
         {
           "category": "Terapias capilares",
@@ -499,14 +455,12 @@
         {
           "category": "Terapias capilares",
           "name": "Mucota",
-          "price": 550,
-          "priceMax": 1850
+          "price": null
         },
         {
           "category": "Terapias capilares",
           "name": "Moroccanoil",
-          "price": 500,
-          "priceMax": 1890
+          "price": null
         },
         {
           "category": "Terapias capilares",
@@ -516,36 +470,7 @@
         {
           "category": "Terapias capilares",
           "name": "Oyster",
-          "price": 380,
-          "priceMax": 640
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias capilares",
-          "price": 240
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapia flash",
-          "price": 170,
-          "priceMax": 350
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias intensivas",
-          "price": 490
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias intensivas según tratamiento",
-          "price": 450,
-          "priceMax": 850
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Células madre",
-          "price": 450,
-          "priceMax": 1350
+          "price": null
         },
         {
           "category": "Extensiones",
@@ -554,13 +479,60 @@
         },
         {
           "category": "Uñas",
-          "name": "Manicure",
-          "price": null
+          "name": "Manicure Spa",
+          "price": 190
         },
         {
           "category": "Uñas",
-          "name": "Pedicure",
-          "price": null
+          "name": "Pedicure Spa",
+          "price": 340,
+          "priceNote": "Incluye microdermoabrasión, retiro de callosidades y pulido."
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish, Gelish o gel (aplicación)",
+          "price": 150,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish, Gelish o gel (remover y aplicar)",
+          "price": 230,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Rubber, calcio o vitamina",
+          "price": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Dipping más Gelish",
+          "price": 250
+        },
+        {
+          "category": "Uñas",
+          "name": "Uñas Gel Tip con Gelish, Polish o color",
+          "price": 320,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Uñas de acrílico",
+          "price": 350,
+          "priceNote": "Desde. Varía según tamaño; decoración se cotiza."
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure con acrílico medicado",
+          "price": 440,
+          "priceNote": "Desde. Incluye pedicure y tratamiento de onicoplastia de una uña."
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure con acrílico medicado",
+          "price": 290,
+          "priceNote": "Desde. Incluye manicure y tratamiento de una uña; cotizar según cantidad de uñas."
         },
         {
           "category": "Uñas",
@@ -569,92 +541,99 @@
         },
         {
           "category": "Uñas",
-          "name": "Soft Gel",
-          "price": 320
-        },
-        {
-          "category": "Uñas",
           "name": "Decoración",
-          "price": 35,
-          "priceMax": 150
-        },
-        {
-          "category": "Uñas",
-          "name": "Polish y uñas",
-          "price": 150
-        },
-        {
-          "category": "Uñas",
-          "name": "Manicure spa",
-          "price": 190
-        },
-        {
-          "category": "Uñas",
-          "name": "Pedicure spa",
-          "price": 340
-        },
-        {
-          "category": "Uñas",
-          "name": "Decoración por uña",
-          "price": 15,
-          "priceNote": "Desde"
-        },
-        {
-          "category": "Uñas",
-          "name": "Tratamiento Onicoplastia",
           "price": null
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje social",
-          "price": 890
+          "name": "Maquillaje HD",
+          "price": 890,
+          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas de tira y productos MAC de alta definición."
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Peinado y maquillaje para eventos",
-          "price": 1350
+          "name": "Maquillaje aerógrafo",
+          "price": 990,
+          "priceNote": "Alta definición, ultraligero y de larga duración, ideal para eventos."
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje de fantasía",
+          "price": 490,
+          "priceNote": "Desde. Varía según complejidad."
         },
         {
           "category": "Maquillaje y novias",
           "name": "Paquete de novia",
-          "price": 1990
+          "price": null
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje completo con pestañas",
-          "price": 890
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Maquillaje aerógrafo con pestañas",
-          "price": 990
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Paquete XV años",
-          "price": 1990
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Lifting de pestañas",
-          "price": 350
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Microblaiding",
-          "price": 2500,
-          "priceNote": "Catálogo indica retoque gratis"
+          "name": "Peinado y maquillaje para eventos",
+          "price": null
         },
         {
           "category": "Depilación",
-          "name": "Depilación europea",
+          "name": "Cera española · Ceja",
+          "price": 135
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Labio o bozo",
           "price": 115
         },
         {
           "category": "Depilación",
-          "name": "Paquetes de depilación",
-          "price": 320,
-          "priceNote": "Desde"
+          "name": "Cera española · Rostro",
+          "price": 320
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Axila",
+          "price": 150
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Media pierna",
+          "price": 195
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Pierna completa",
+          "price": 360
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Bikini",
+          "price": 200,
+          "priceNote": "Desde. Área fuera del traje de baño."
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Bikini brasileño",
+          "price": 330,
+          "priceNote": "Área completa."
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Planchado o laminado de ceja",
+          "price": 180
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Rizado o lifting de pestañas",
+          "price": 350
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Entintado de ceja",
+          "price": 180
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Microblading",
+          "price": 2500,
+          "priceNote": "Diseño previo con lápiz y técnica pelo a pelo; requiere retoque a los 30 días."
         },
         {
           "category": "Spa y masajes",
@@ -682,134 +661,112 @@
         "promociones": [],
         "ubicacion": [],
         "contacto": []
+      },
+      "reference": "Frente a Farmacia Simi.",
+      "parkingNote": "Estacionamiento sujeto a disponibilidad.",
+      "extraPhones": [
+        "2288139192"
+      ],
+      "categoryNotes": {
+        "Depilación": "Cera 100% natural de baja fusión, con producto pre y post depilatorio. Pregunta por paquetes y promociones.",
+        "Cejas y pestañas": "Pregunta por nuestros paquetes de mirada.",
+        "Uñas": "Utilizamos productos seguros para tu salud.",
+        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o keratinas anteriores."
       }
     },
     {
       "slug": "xalapa-avila-camacho",
       "name": "Xalapa Ávila Camacho",
       "city": "Xalapa",
-      "address": "Av. Manuel Ávila Camacho 216, Centro, Xalapa, Veracruz, México",
+      "address": "Av. Manuel Ávila Camacho 216, Zona Centro, 91000 Xalapa-Enríquez, Veracruz, México",
       "phone": "2288148920",
       "hours": "Lunes 8:00–21:00 · Martes 8:00–21:00 · Miércoles 8:00–21:00 · Jueves 8:00–21:00 · Viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/PeinadoExpressXal",
       "whatsapp": "522281585678",
-      "parking": false,
+      "parking": true,
       "services": [
         {
           "category": "Corte y peinado",
-          "name": "Dama",
-          "price": 300
+          "name": "Corte caballero",
+          "price": 220,
+          "priceNote": "Incluye shampoo y masaje."
         },
         {
           "category": "Corte y peinado",
-          "name": "Caballero",
-          "price": 220
+          "name": "Corte infantil hasta 10 años",
+          "price": 180
         },
         {
           "category": "Corte y peinado",
-          "name": "Infantil",
-          "price": null
+          "name": "Corte dama con planchado",
+          "price": 300,
+          "priceNote": "Desde. Incluye shampoo; varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Secado",
-          "price": null
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Estilizado",
-          "price": null
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Peinados para eventos",
-          "price": 800
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Peinado",
-          "price": 450,
-          "priceNote": "Según modelo y largo"
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Planchado o moldeado",
+          "name": "Planchado",
           "price": 195,
-          "priceMax": 350
+          "priceNote": "Desde. Varía según largo y abundancia."
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Moldeado, secado o brushing",
+          "price": 195,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
           "name": "Rizos y ondas",
-          "price": 190,
-          "priceMax": 420
+          "price": 230,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Peinado elaborado",
-          "price": 420,
-          "priceMax": 650
+          "name": "Rizos con tenaza",
+          "price": 310,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Peinado novia, XV años o graduación",
-          "price": 950
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Permanente caballero",
-          "price": 500,
-          "priceNote": "Desde"
+          "name": "Peinado recogido o semirrecogido",
+          "price": 550,
+          "priceNote": "Desde. Varía según complejidad, largo y abundancia."
         },
         {
           "category": "Color y efectos",
-          "name": "Coloración italiana",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Sin amoniaco",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Retoque de raíz",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Cobertura de canas",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Balayage",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Mechas",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Cambio de look",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Tinte / color",
+          "name": "Tinte",
           "price": 425,
-          "priceNote": "Incluye referencias de rayos, tinte, retoque y matiz; cotizar técnica específica"
+          "priceNote": "Desde. Retoque de un centímetro en cabello de abundancia promedio; cotizar según crecimiento, largo, abundancia y secado o planchado."
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Matiz",
+          "price": 320,
+          "priceNote": "Desde. Depende del largo y abundancia; secado o planchado se cotizan."
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Efectos de color, rayos, baby lights, balayage, ombré, falso crecimiento y mechas",
+          "price": 1700,
+          "priceNote": "Desde. Requiere valoración previa; cotización según complejidad, largo y abundancia."
         },
         {
           "category": "Keratinas y alaciados",
           "name": "Keratina sin formol",
-          "price": null
+          "price": null,
+          "priceNote": "Enriquecida con queratina hidrolizada, aminoácidos y vitaminas; ayuda a reducir frizz y mejorar brillo y manejabilidad."
         },
         {
           "category": "Keratinas y alaciados",
           "name": "Keratina biomimética",
-          "price": null
+          "price": 1500,
+          "priceNote": "Desde. Efecto espejo, libre de formol. Duración 2.5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina vegana",
+          "price": 1500,
+          "priceNote": "Desde. Reduce el frizz; consulta detalles y resultado esperado."
         },
         {
           "category": "Keratinas y alaciados",
@@ -817,15 +774,10 @@
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratinas (vegana o alemana)",
-          "price": 1200
-        },
-        {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina rizos",
-          "price": 700,
-          "priceNote": "Desde"
+          "category": "Terapias capilares",
+          "name": "Tratamiento capilar",
+          "price": null,
+          "priceNote": "Distintas marcas y terapias según las necesidades del cabello o cuero cabelludo. Consulta opciones con tu sucursal."
         },
         {
           "category": "Terapias capilares",
@@ -840,14 +792,12 @@
         {
           "category": "Terapias capilares",
           "name": "Mucota",
-          "price": 550,
-          "priceMax": 1850
+          "price": null
         },
         {
           "category": "Terapias capilares",
           "name": "Moroccanoil",
-          "price": 500,
-          "priceMax": 1890
+          "price": null
         },
         {
           "category": "Terapias capilares",
@@ -857,36 +807,7 @@
         {
           "category": "Terapias capilares",
           "name": "Oyster",
-          "price": 380,
-          "priceMax": 640
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias capilares",
-          "price": 240
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapia flash",
-          "price": 170,
-          "priceMax": 350
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias intensivas",
-          "price": 490
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias intensivas según tratamiento",
-          "price": 450,
-          "priceMax": 850
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Células madre",
-          "price": 450,
-          "priceMax": 1350
+          "price": null
         },
         {
           "category": "Extensiones",
@@ -895,13 +816,60 @@
         },
         {
           "category": "Uñas",
-          "name": "Manicure",
-          "price": null
+          "name": "Manicure Spa",
+          "price": 190
         },
         {
           "category": "Uñas",
-          "name": "Pedicure",
-          "price": null
+          "name": "Pedicure Spa",
+          "price": 340,
+          "priceNote": "Incluye microdermoabrasión, retiro de callosidades y pulido."
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish, Gelish o gel (aplicación)",
+          "price": 150,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish, Gelish o gel (remover y aplicar)",
+          "price": 230,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Rubber, calcio o vitamina",
+          "price": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Dipping más Gelish",
+          "price": 250
+        },
+        {
+          "category": "Uñas",
+          "name": "Uñas Gel Tip con Gelish, Polish o color",
+          "price": 320,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Uñas de acrílico",
+          "price": 350,
+          "priceNote": "Desde. Varía según tamaño; decoración se cotiza."
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure con acrílico medicado",
+          "price": 440,
+          "priceNote": "Desde. Incluye pedicure y tratamiento de onicoplastia de una uña."
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure con acrílico medicado",
+          "price": 290,
+          "priceNote": "Desde. Incluye manicure y tratamiento de una uña; cotizar según cantidad de uñas."
         },
         {
           "category": "Uñas",
@@ -910,92 +878,99 @@
         },
         {
           "category": "Uñas",
-          "name": "Soft Gel",
-          "price": 320
-        },
-        {
-          "category": "Uñas",
           "name": "Decoración",
-          "price": 35,
-          "priceMax": 150
-        },
-        {
-          "category": "Uñas",
-          "name": "Polish y uñas",
-          "price": 150
-        },
-        {
-          "category": "Uñas",
-          "name": "Manicure spa",
-          "price": 190
-        },
-        {
-          "category": "Uñas",
-          "name": "Pedicure spa",
-          "price": 340
-        },
-        {
-          "category": "Uñas",
-          "name": "Decoración por uña",
-          "price": 15,
-          "priceNote": "Desde"
-        },
-        {
-          "category": "Uñas",
-          "name": "Tratamiento Onicoplastia",
           "price": null
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje social",
-          "price": 890
+          "name": "Maquillaje HD",
+          "price": 890,
+          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas de tira y productos MAC de alta definición."
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Peinado y maquillaje para eventos",
-          "price": 1350
+          "name": "Maquillaje aerógrafo",
+          "price": 990,
+          "priceNote": "Alta definición, ultraligero y de larga duración, ideal para eventos."
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje de fantasía",
+          "price": 490,
+          "priceNote": "Desde. Varía según complejidad."
         },
         {
           "category": "Maquillaje y novias",
           "name": "Paquete de novia",
-          "price": 1990
+          "price": null
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje completo con pestañas",
-          "price": 890
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Maquillaje aerógrafo con pestañas",
-          "price": 990
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Paquete XV años",
-          "price": 1990
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Lifting de pestañas",
-          "price": 350
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Microblaiding",
-          "price": 2500,
-          "priceNote": "Catálogo indica retoque gratis"
+          "name": "Peinado y maquillaje para eventos",
+          "price": null
         },
         {
           "category": "Depilación",
-          "name": "Depilación europea",
+          "name": "Cera española · Ceja",
+          "price": 135
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Labio o bozo",
           "price": 115
         },
         {
           "category": "Depilación",
-          "name": "Paquetes de depilación",
-          "price": 320,
-          "priceNote": "Desde"
+          "name": "Cera española · Rostro",
+          "price": 320
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Axila",
+          "price": 150
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Media pierna",
+          "price": 195
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Pierna completa",
+          "price": 360
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Bikini",
+          "price": 200,
+          "priceNote": "Desde. Área fuera del traje de baño."
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Bikini brasileño",
+          "price": 330,
+          "priceNote": "Área completa."
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Planchado o laminado de ceja",
+          "price": 180
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Rizado o lifting de pestañas",
+          "price": 350
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Entintado de ceja",
+          "price": 180
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Microblading",
+          "price": 2500,
+          "priceNote": "Diseño previo con lápiz y técnica pelo a pelo; requiere retoque a los 30 días."
         },
         {
           "category": "Spa y masajes",
@@ -1023,134 +998,110 @@
         "promociones": [],
         "ubicacion": [],
         "contacto": []
+      },
+      "reference": "",
+      "parkingNote": "Estacionamiento disponible.",
+      "extraPhones": [],
+      "categoryNotes": {
+        "Depilación": "Cera 100% natural de baja fusión, con producto pre y post depilatorio. Pregunta por paquetes y promociones.",
+        "Cejas y pestañas": "Pregunta por nuestros paquetes de mirada.",
+        "Uñas": "Utilizamos productos seguros para tu salud.",
+        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o keratinas anteriores."
       }
     },
     {
       "slug": "xalapa-cumbres",
       "name": "Xalapa Cumbres",
       "city": "Xalapa",
-      "address": "Paseo de los Alpes 37, Residencial Las Cumbres, Xalapa, Veracruz, México",
+      "address": "Paseo de los Alpes 37, Residencial Las Cumbres, Real del Bosque, 91193 Xalapa-Enríquez, Veracruz, México",
       "phone": "2286885130",
       "hours": "Lunes 8:00–21:00 · Martes 8:00–21:00 · Miércoles 8:00–21:00 · Jueves 8:00–21:00 · Viernes 8:00–21:00 · Sábado 8:30–21:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/pages/Peinado-Express-Cumbres/1553295174973291",
       "whatsapp": "522282191185",
-      "parking": false,
+      "parking": true,
       "services": [
         {
           "category": "Corte y peinado",
-          "name": "Dama",
-          "price": 300
+          "name": "Corte caballero",
+          "price": 220,
+          "priceNote": "Incluye shampoo y masaje."
         },
         {
           "category": "Corte y peinado",
-          "name": "Caballero",
-          "price": 220
+          "name": "Corte infantil hasta 10 años",
+          "price": 180
         },
         {
           "category": "Corte y peinado",
-          "name": "Infantil",
-          "price": null
+          "name": "Corte dama con planchado",
+          "price": 300,
+          "priceNote": "Desde. Incluye shampoo; varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Secado",
-          "price": null
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Estilizado",
-          "price": null
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Peinados para eventos",
-          "price": 800
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Peinado",
-          "price": 450,
-          "priceNote": "Según modelo y largo"
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Planchado o moldeado",
+          "name": "Planchado",
           "price": 195,
-          "priceMax": 350
+          "priceNote": "Desde. Varía según largo y abundancia."
+        },
+        {
+          "category": "Corte y peinado",
+          "name": "Moldeado, secado o brushing",
+          "price": 195,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
           "name": "Rizos y ondas",
-          "price": 190,
-          "priceMax": 420
+          "price": 230,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Peinado elaborado",
-          "price": 420,
-          "priceMax": 650
+          "name": "Rizos con tenaza",
+          "price": 310,
+          "priceNote": "Desde. Varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
-          "name": "Peinado novia, XV años o graduación",
-          "price": 950
-        },
-        {
-          "category": "Corte y peinado",
-          "name": "Permanente caballero",
-          "price": 500,
-          "priceNote": "Desde"
+          "name": "Peinado recogido o semirrecogido",
+          "price": 550,
+          "priceNote": "Desde. Varía según complejidad, largo y abundancia."
         },
         {
           "category": "Color y efectos",
-          "name": "Coloración italiana",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Sin amoniaco",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Retoque de raíz",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Cobertura de canas",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Balayage",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Mechas",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Cambio de look",
-          "price": null
-        },
-        {
-          "category": "Color y efectos",
-          "name": "Tinte / color",
+          "name": "Tinte",
           "price": 425,
-          "priceNote": "Incluye referencias de rayos, tinte, retoque y matiz; cotizar técnica específica"
+          "priceNote": "Desde. Retoque de un centímetro en cabello de abundancia promedio; cotizar según crecimiento, largo, abundancia y secado o planchado."
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Matiz",
+          "price": 320,
+          "priceNote": "Desde. Depende del largo y abundancia; secado o planchado se cotizan."
+        },
+        {
+          "category": "Color y efectos",
+          "name": "Efectos de color, rayos, baby lights, balayage, ombré, falso crecimiento y mechas",
+          "price": 1700,
+          "priceNote": "Desde. Requiere valoración previa; cotización según complejidad, largo y abundancia."
         },
         {
           "category": "Keratinas y alaciados",
           "name": "Keratina sin formol",
-          "price": null
+          "price": null,
+          "priceNote": "Enriquecida con queratina hidrolizada, aminoácidos y vitaminas; ayuda a reducir frizz y mejorar brillo y manejabilidad."
         },
         {
           "category": "Keratinas y alaciados",
           "name": "Keratina biomimética",
-          "price": null
+          "price": 1500,
+          "priceNote": "Desde. Efecto espejo, libre de formol. Duración 2.5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
+        },
+        {
+          "category": "Keratinas y alaciados",
+          "name": "Keratina vegana",
+          "price": 1500,
+          "priceNote": "Desde. Reduce el frizz; consulta detalles y resultado esperado."
         },
         {
           "category": "Keratinas y alaciados",
@@ -1158,15 +1109,10 @@
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratinas (vegana o alemana)",
-          "price": 1200
-        },
-        {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina rizos",
-          "price": 700,
-          "priceNote": "Desde"
+          "category": "Terapias capilares",
+          "name": "Tratamiento capilar",
+          "price": null,
+          "priceNote": "Distintas marcas y terapias según las necesidades del cabello o cuero cabelludo. Consulta opciones con tu sucursal."
         },
         {
           "category": "Terapias capilares",
@@ -1181,14 +1127,12 @@
         {
           "category": "Terapias capilares",
           "name": "Mucota",
-          "price": 550,
-          "priceMax": 1850
+          "price": null
         },
         {
           "category": "Terapias capilares",
           "name": "Moroccanoil",
-          "price": 500,
-          "priceMax": 1890
+          "price": null
         },
         {
           "category": "Terapias capilares",
@@ -1198,36 +1142,7 @@
         {
           "category": "Terapias capilares",
           "name": "Oyster",
-          "price": 380,
-          "priceMax": 640
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias capilares",
-          "price": 240
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapia flash",
-          "price": 170,
-          "priceMax": 350
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias intensivas",
-          "price": 490
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Terapias intensivas según tratamiento",
-          "price": 450,
-          "priceMax": 850
-        },
-        {
-          "category": "Terapias capilares",
-          "name": "Células madre",
-          "price": 450,
-          "priceMax": 1350
+          "price": null
         },
         {
           "category": "Extensiones",
@@ -1236,13 +1151,60 @@
         },
         {
           "category": "Uñas",
-          "name": "Manicure",
-          "price": null
+          "name": "Manicure Spa",
+          "price": 190
         },
         {
           "category": "Uñas",
-          "name": "Pedicure",
-          "price": null
+          "name": "Pedicure Spa",
+          "price": 340,
+          "priceNote": "Incluye microdermoabrasión, retiro de callosidades y pulido."
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish, Gelish o gel (aplicación)",
+          "price": 150,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Polish, Gelish o gel (remover y aplicar)",
+          "price": 230,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Rubber, calcio o vitamina",
+          "price": 150
+        },
+        {
+          "category": "Uñas",
+          "name": "Dipping más Gelish",
+          "price": 250
+        },
+        {
+          "category": "Uñas",
+          "name": "Uñas Gel Tip con Gelish, Polish o color",
+          "price": 320,
+          "priceNote": "Decoración se cotiza según diseño."
+        },
+        {
+          "category": "Uñas",
+          "name": "Uñas de acrílico",
+          "price": 350,
+          "priceNote": "Desde. Varía según tamaño; decoración se cotiza."
+        },
+        {
+          "category": "Uñas",
+          "name": "Pedicure con acrílico medicado",
+          "price": 440,
+          "priceNote": "Desde. Incluye pedicure y tratamiento de onicoplastia de una uña."
+        },
+        {
+          "category": "Uñas",
+          "name": "Manicure con acrílico medicado",
+          "price": 290,
+          "priceNote": "Desde. Incluye manicure y tratamiento de una uña; cotizar según cantidad de uñas."
         },
         {
           "category": "Uñas",
@@ -1251,97 +1213,99 @@
         },
         {
           "category": "Uñas",
-          "name": "Soft Gel",
-          "price": 320
-        },
-        {
-          "category": "Uñas",
           "name": "Decoración",
-          "price": 35,
-          "priceMax": 150
-        },
-        {
-          "category": "Uñas",
-          "name": "Polish y uñas",
-          "price": 150
-        },
-        {
-          "category": "Uñas",
-          "name": "Manicure spa",
-          "price": 190
-        },
-        {
-          "category": "Uñas",
-          "name": "Pedicure spa",
-          "price": 340
-        },
-        {
-          "category": "Uñas",
-          "name": "Decoración por uña",
-          "price": 15,
-          "priceNote": "Desde"
-        },
-        {
-          "category": "Uñas",
-          "name": "Tratamiento Onicoplastia",
           "price": null
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje social",
-          "price": 890
+          "name": "Maquillaje HD",
+          "price": 890,
+          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas de tira y productos MAC de alta definición."
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Peinado y maquillaje para eventos",
-          "price": 1350
+          "name": "Maquillaje aerógrafo",
+          "price": 990,
+          "priceNote": "Alta definición, ultraligero y de larga duración, ideal para eventos."
+        },
+        {
+          "category": "Maquillaje y novias",
+          "name": "Maquillaje de fantasía",
+          "price": 490,
+          "priceNote": "Desde. Varía según complejidad."
         },
         {
           "category": "Maquillaje y novias",
           "name": "Paquete de novia",
-          "price": 1990
+          "price": null
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje completo con pestañas",
-          "price": 890
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Maquillaje aerógrafo con pestañas",
-          "price": 990
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Paquete XV años",
-          "price": 1990
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Lifting de pestañas",
-          "price": 350
-        },
-        {
-          "category": "Maquillaje y novias",
-          "name": "Microblaiding",
-          "price": 2500,
-          "priceNote": "Catálogo indica retoque gratis"
+          "name": "Peinado y maquillaje para eventos",
+          "price": null
         },
         {
           "category": "Depilación",
-          "name": "Depilación europea",
+          "name": "Cera española · Ceja",
+          "price": 135
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Labio o bozo",
           "price": 115
         },
         {
           "category": "Depilación",
-          "name": "Depilación láser",
-          "price": 325
+          "name": "Cera española · Rostro",
+          "price": 320
         },
         {
           "category": "Depilación",
-          "name": "Paquetes de depilación",
-          "price": 320,
-          "priceNote": "Desde"
+          "name": "Cera española · Axila",
+          "price": 150
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Media pierna",
+          "price": 195
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Pierna completa",
+          "price": 360
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Bikini",
+          "price": 200,
+          "priceNote": "Desde. Área fuera del traje de baño."
+        },
+        {
+          "category": "Depilación",
+          "name": "Cera española · Bikini brasileño",
+          "price": 330,
+          "priceNote": "Área completa."
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Planchado o laminado de ceja",
+          "price": 180
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Rizado o lifting de pestañas",
+          "price": 350
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Entintado de ceja",
+          "price": 180
+        },
+        {
+          "category": "Cejas y pestañas",
+          "name": "Microblading",
+          "price": 2500,
+          "priceNote": "Diseño previo con lápiz y técnica pelo a pelo; requiere retoque a los 30 días."
         },
         {
           "category": "Spa y masajes",
@@ -1357,6 +1321,31 @@
           "category": "Spa y masajes",
           "name": "Masaje con piedras calientes",
           "price": null
+        },
+        {
+          "category": "Depilación",
+          "name": "Láser · Labio o bozo",
+          "price": 295
+        },
+        {
+          "category": "Depilación",
+          "name": "Láser · Rostro",
+          "price": 595
+        },
+        {
+          "category": "Depilación",
+          "name": "Láser · Axila",
+          "price": 325
+        },
+        {
+          "category": "Depilación",
+          "name": "Láser · Media pierna",
+          "price": 635
+        },
+        {
+          "category": "Depilación",
+          "name": "Láser · Pierna completa",
+          "price": 995
         }
       ],
       "photos": [],
@@ -1369,18 +1358,29 @@
         "promociones": [],
         "ubicacion": [],
         "contacto": []
+      },
+      "reference": "Frente a Farmacia del Ahorro.",
+      "parkingNote": "Estacionamiento disponible.",
+      "extraPhones": [
+        "2286883015"
+      ],
+      "categoryNotes": {
+        "Depilación": "Cera 100% natural de baja fusión, con producto pre y post depilatorio. Pregunta por paquetes y promociones. Láser de diodo español: requiere valoración previa sin costo.",
+        "Cejas y pestañas": "Pregunta por nuestros paquetes de mirada.",
+        "Uñas": "Utilizamos productos seguros para tu salud.",
+        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o keratinas anteriores."
       }
     },
     {
       "slug": "veracruz",
       "name": "Veracruz · Boca del Río",
       "city": "Veracruz",
-      "address": "Plaza Veleros, Blvd. Boca del Río–Antón Lizardo 901-F-06, El Conchal, Veracruz, México",
-      "phone": "2293656633",
+      "address": "Plaza Veleros, Boulevard Boca del Río–Antón Lizardo 901-F-06, 95264 El Conchal, Veracruz, México",
+      "phone": "2299564945",
       "hours": "Lunes 8:00–20:00 · Martes 8:00–20:00 · Miércoles 8:00–20:00 · Jueves 8:00–20:00 · Viernes 8:00–20:00 · Sábado 8:00–20:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/profile.php?id=100092015439308",
       "whatsapp": "522293656633",
-      "parking": false,
+      "parking": true,
       "services": [
         {
           "category": "Corte y peinado",
@@ -1641,14 +1641,17 @@
         "ubicacion": [],
         "contacto": []
       },
-      "instagram": "https://www.instagram.com/peinado_express_veracruz/"
+      "instagram": "https://www.instagram.com/peinado_express_veracruz/",
+      "reference": "En la Riviera Veracruzana, pasando Plaza El Dorado.",
+      "parkingNote": "Estacionamiento disponible.",
+      "extraPhones": []
     },
     {
       "slug": "merida",
       "name": "Mérida",
       "city": "Mérida",
-      "address": "Plaza Di Bari, C. 30 337B, local 8, San Ramón Norte, Mérida, Yucatán, México",
-      "phone": "9995066917",
+      "address": "Plaza Di Bari, C. 30 337B-local 8, entre 43 y 42, San Ramón Norte, 97117 Mérida, Yucatán, México",
+      "phone": "9999449644",
       "hours": "Lunes 9:00–19:00 · Martes 9:00–19:00 · Miércoles 9:00–19:00 · Jueves 9:00–19:00 · Viernes 9:00–19:00 · Sábado 9:00–19:00 · Domingo 10:00–16:00",
       "facebook": "https://www.facebook.com/profile.php?id=61576959045631",
       "whatsapp": "529995066917",
@@ -1860,12 +1863,93 @@
         "promociones": [],
         "ubicacion": [],
         "contacto": []
-      }
+      },
+      "reference": "Entrando por Av. Andrés García Lavín, donde está Fresh Pot, último local en planta baja.",
+      "parkingNote": "",
+      "extraPhones": []
     }
   ],
   "events": [],
   "brandDays": [],
-  "promotions": [],
+  "promotions": [
+    {
+      "title": "Lunes · Depilación",
+      "description": "15% en depilación con cera europea y, en Cumbres, láser. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "published": true,
+      "branches": [
+        "coatepec",
+        "xalapa-araucarias",
+        "xalapa-avila-camacho",
+        "xalapa-cumbres"
+      ]
+    },
+    {
+      "title": "Martes · Keratinas",
+      "description": "15% en keratinas. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "published": true,
+      "branches": [
+        "coatepec",
+        "xalapa-araucarias",
+        "xalapa-avila-camacho",
+        "xalapa-cumbres"
+      ]
+    },
+    {
+      "title": "Miércoles · Color",
+      "description": "15% en servicios de color. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "published": true,
+      "branches": [
+        "coatepec",
+        "xalapa-araucarias",
+        "xalapa-avila-camacho",
+        "xalapa-cumbres"
+      ]
+    },
+    {
+      "title": "Jueves · Terapias capilares",
+      "description": "15% en terapias capilares. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "published": true,
+      "branches": [
+        "coatepec",
+        "xalapa-araucarias",
+        "xalapa-avila-camacho",
+        "xalapa-cumbres"
+      ]
+    },
+    {
+      "title": "Viernes · Peinado Express",
+      "description": "15% en planchado, moldeado y rizos/ondas. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "published": true,
+      "branches": [
+        "coatepec",
+        "xalapa-araucarias",
+        "xalapa-avila-camacho",
+        "xalapa-cumbres"
+      ]
+    },
+    {
+      "title": "Polish, Gelish o gel",
+      "description": "2 por $250. Decoración, retiro y servicios adicionales se cotizan aparte. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "published": true,
+      "branches": [
+        "coatepec",
+        "xalapa-araucarias",
+        "xalapa-avila-camacho",
+        "xalapa-cumbres"
+      ]
+    },
+    {
+      "title": "Semana de cumpleaños",
+      "description": "20% de descuento en servicios durante un día de la semana de tu cumpleaños. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "published": true,
+      "branches": [
+        "coatepec",
+        "xalapa-araucarias",
+        "xalapa-avila-camacho",
+        "xalapa-cumbres"
+      ]
+    }
+  ],
   "products": [],
   "media": {
     "inicio": [
@@ -1924,5 +2008,30 @@
     "marcas": [],
     "tienda": [],
     "contacto": []
-  }
+  },
+  "callCenterHours": "Lunes 8:00–20:30 · Martes 8:00–20:30 · Miércoles 8:00–20:30 · Jueves 8:00–20:30 · Viernes 8:00–20:30 · Sábado 8:30–20:30 · Domingo 10:00–15:30",
+  "callCenterAfterHours": "Gracias por escribir a Peinado Express. Aunque en este momento nuestra recepción no está disponible, puedo ayudarte a encontrar el servicio que necesitas. Puedes enviar tu consulta por WhatsApp para que nuestro equipo la atienda en horario hábil.",
+  "about": "Somos un concepto integral de belleza y cuidado personal para toda la familia. En una misma visita puedes disfrutar distintos servicios y, cuando la operación lo permite, algunos incluso simultáneamente. Ofrecemos atención profesional, líneas de productos especializadas y amplios horarios. Atendemos con y sin cita, sujeto a disponibilidad. 23 años nos respaldan.",
+  "policies": [
+    [
+      "Atención",
+      "Atendemos con y sin cita, sujeto a disponibilidad. Para consultar espacios, cambios o cancelaciones, contacta a tu sucursal."
+    ],
+    [
+      "Pagos",
+      "Efectivo y tarjetas Visa, Mastercard y American Express. Las transferencias requieren validación previa de administración; comparte el comprobante. Para grupos o ciertos servicios puede solicitarse anticipo."
+    ],
+    [
+      "Cancelaciones y puntualidad",
+      "Agradecemos cancelar con 24 horas de anticipación. Tolerancia máxima de 15 minutos; después, atención sujeta a disponibilidad."
+    ],
+    [
+      "Menores y adultos mayores",
+      "Los menores requieren acompañante, al igual que adultos mayores que necesiten cuidados especiales."
+    ],
+    [
+      "Días festivos",
+      "Cerramos el 1 de enero, domingo de Semana Santa, 16 de septiembre y 25 de diciembre. Horario especial el 10 de mayo, 24 y 31 de diciembre, viernes y sábado de Semana Santa; consulta a tu sucursal."
+    ]
+  ]
 }
