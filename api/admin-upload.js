@@ -17,7 +17,7 @@ export default async function handler(req,res){
  if(!valid)return res.status(400).json({error:'Formato de archivo inválido.'});
  const path=target+'/'+randomUUID()+'.'+(image?'jpg':mp4?'mp4':'webm');
  const r=await fetch('https://api.github.com/repos/Yamilethklu/peinado_express/contents/public/uploads/'+path,{method:'PUT',headers:{Authorization:'Bearer '+git,Accept:'application/vnd.github+json','User-Agent':'peinado-express-admin','X-GitHub-Api-Version':'2022-11-28','Content-Type':'application/json'},body:JSON.stringify({message:'Cargar multimedia '+target,content:bytes.toString('base64'),branch:'main'})});
- if(!r.ok)return res.status(502).json({error:'GitHub rechazó la carga. Revisa permisos del token.'});
+ if(!r.ok){const hints={401:'Token inválido o vencido.',403:'Permiso de escritura denegado. El token necesita Contents: Read and write; revisa también las reglas de main.',404:'Repositorio inaccesible para escritura. Revisa el acceso del token a peinado_express.',409:'Conflicto de escritura. Intenta subir el archivo nuevamente.',422:'GitHub rechazó la ruta o la escritura. Revisa las reglas del repositorio.'};return res.status(502).json({error:'GitHub ('+r.status+', carga): '+(hints[r.status]||'No se pudo guardar el archivo.')})}
  return res.status(201).json({src:'/assets/uploads/'+path});
  }catch{return res.status(502).json({error:'No se pudo cargar el archivo.'})}
 }
