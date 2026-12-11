@@ -5,7 +5,7 @@ export default async function handler(req,res){
  res.setHeader('Cache-Control','no-store');
  if(req.method!=='POST')return res.status(405).json({error:'Método no permitido'});
  const secret=process.env.ADMIN_ACCESS_KEY;
- if(!secret||secret.length<24||!process.env.BLOB_READ_WRITE_TOKEN)return res.status(503).json({error:'Almacenamiento de videos grandes pendiente de conectar en Vercel.'});
+ if(!secret||secret.length<12||!process.env.BLOB_READ_WRITE_TOKEN)return res.status(503).json({error:'Almacenamiento de videos grandes pendiente de conectar en Vercel.'});
  try{
  const body=typeof req.body==='string'?JSON.parse(req.body):req.body;
  const response=await handleUpload({body,request:req,onBeforeGenerateToken:async(pathname)=>{

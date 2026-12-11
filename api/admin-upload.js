@@ -5,7 +5,7 @@ export default async function handler(req,res){
  res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');
  if(req.method!=='POST')return res.status(405).json({error:'Método no permitido'});
  const secret=process.env.ADMIN_ACCESS_KEY,git=process.env.GITHUB_CONTENT_TOKEN;
- if(!secret||secret.length<24||!git)return res.status(503).json({error:'Configura las credenciales privadas del panel.'});
+ if(!secret||secret.length<12||!git)return res.status(503).json({error:'Configura las credenciales privadas del panel.'});
  if(!timingSafeEqual(digest(req.headers.authorization||''),digest('Bearer '+secret)))return res.status(401).json({error:'Acceso incorrecto'});
  try{
  const {target,base64,kind='image'}=typeof req.body==='string'?JSON.parse(req.body):req.body||{};
