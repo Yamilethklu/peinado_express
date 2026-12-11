@@ -1,5 +1,7 @@
 import {waLink,categoryId} from './site.mjs';
+import {initAnalytics,track} from './analytics-client.js';
 const data=JSON.parse(document.querySelector('#assistant-data').textContent),dialog=document.querySelector('#assistant'),form=dialog.querySelector('form'),result=dialog.querySelector('#results');
+initAnalytics(data.analytics,data.localSlug);
 const city=form.elements.city,zone=form.elements.zone,service=form.elements.service,zoneField=document.querySelector('#zone-field'),intro=document.querySelector('#assistant-intro');
 const zoneNames={'xalapa-araucarias':'Araucarias','xalapa-avila-camacho':'Ávila Camacho (Centro)','xalapa-cumbres':'Cumbres'};
 function selectedBranch(){return data.branches.find(b=>b.city===city.value&&(city.value!=='Xalapa'||b.slug===zone.value))}
@@ -9,7 +11,7 @@ city.addEventListener('change',zones);zone.addEventListener('change',services);
 zones();
 document.querySelectorAll('[data-assistant]').forEach(b=>b.addEventListener('click',()=>{const call=b.dataset.assistant==='call',contact=b.dataset.assistant==='contact';dialog.querySelector('h2').textContent=call?'Call Center':contact?'Contáctanos':'Servicios y precios';form.hidden=call||contact;intro.hidden=call||contact;result.replaceChildren();if(contact){renderContact()}else if(call){const url=waLink(data.callCenter,'Hola, quisiera información de Peinado Express');if(url){const p=document.createElement('p');p.textContent='Horarios de recepción: '+data.callCenterHours;result.append(p);const msg=document.createElement('p');msg.textContent=callCenterOpen()?'Gracias por escribir a Peinado Express. Con gusto te atendemos por WhatsApp.':data.callCenterAfterHours;result.append(msg);const a=document.createElement('a');a.className='primary';a.href=url;a.textContent='WhatsApp Call Center';result.append(a)}else result.textContent='El número general está pendiente de confirmación.'}else{zones()}dialog.showModal()}));
 dialog.querySelector('.close').addEventListener('click',()=>dialog.close());
-form.addEventListener('submit',e=>{e.preventDefault();const b=selectedBranch();if(!b||!b.categories.includes(service.value))return;const url=new URL(data.prefix+'sucursales/'+b.slug+'/',location.href);url.hash=categoryId(service.value);location.assign(url.href)});
+form.addEventListener('submit',e=>{e.preventDefault();const b=selectedBranch();if(!b||!b.categories.includes(service.value))return;const url=new URL(data.prefix+'sucursales/'+b.slug+'/',location.href);url.hash=categoryId(service.value);track('price_search',{branch:b.slug,category:categoryId(service.value)});location.assign(url.href)});
 function openSelectedCategory(){const id=location.hash.slice(1);const card=document.getElementById(id);if(!card||!card.matches('details.service-square'))return;card.open=true;requestAnimationFrame(()=>card.scrollIntoView({block:'start',behavior:'instant'}))}
 openSelectedCategory();window.addEventListener('hashchange',openSelectedCategory);window.addEventListener('pageshow',openSelectedCategory);
 

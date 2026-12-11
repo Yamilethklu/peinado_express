@@ -7,3 +7,6 @@ Después de configurar las dos variables de entorno en producción, desplegar nu
 
 ## Videos grandes (opcional)
 En Vercel, conecta un almacén Blob público al proyecto existente y verifica que BLOB_READ_WRITE_TOKEN esté disponible solo en servidor. Realiza otro despliegue. El panel permite videos MP4/WebM de hasta 100 MB por archivo, mediante carga directa autorizada. Las fotos y videos pequeños conservan el flujo anterior. Solo cargar material autorizado para publicación pública; quitar de la galería no elimina el archivo almacenado. Revisar cuotas y costos de almacenamiento antes de habilitarlo. No publicar ni compartir el token.
+
+## Medición opcional
+En la pestaña Call Center y Facebook se pueden introducir los identificadores oficiales de GA4 y Meta Pixel. Dejarlos vacíos desactiva la integración. Antes de activarlos, aprobar el aviso de privacidad y revisar las condiciones de tratamiento de datos de los proveedores. El sitio solicita consentimiento antes de cargar scripts externos de medición, permite rechazar y cambiar la elección. Los eventos incluyen visitas, búsqueda de precios, categorías, clics en WhatsApp, teléfono y cómo llegar; no se pasan textos de consultas, números de clientes ni parámetros de enlaces. Un clic no equivale a una reserva confirmada. Revisar DebugView/Test Events tras configurar.
