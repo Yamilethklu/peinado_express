@@ -10,3 +10,6 @@ En Vercel, conecta un almacén Blob público al proyecto existente y verifica qu
 
 ## Medición opcional
 En la pestaña Call Center y Facebook se pueden introducir los identificadores oficiales de GA4 y Meta Pixel. Dejarlos vacíos desactiva la integración. Antes de activarlos, aprobar el aviso de privacidad y revisar las condiciones de tratamiento de datos de los proveedores. El sitio solicita consentimiento antes de cargar scripts externos de medición, permite rechazar y cambiar la elección. Los eventos incluyen visitas, búsqueda de precios, categorías, clics en WhatsApp, teléfono y cómo llegar; no se pasan textos de consultas, números de clientes ni parámetros de enlaces. Un clic no equivale a una reserva confirmada. Revisar DebugView/Test Events tras configurar.
+
+## Aviso de privacidad
+La pestaña Aviso de privacidad permite introducir el texto oficial y aprobar su publicación. No se genera una página legal con información inventada. Los identificadores GA4 y Meta Pixel no se pueden activar sin un aviso publicado. Para retirar el aviso, primero desactivar ambos identificadores. El texto debe ser revisado y autorizado por la responsable del negocio; la validación técnica no acredita cumplimiento legal.

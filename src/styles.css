@@ -37,3 +37,5 @@ body[data-region=veracruz]{--regional:#099ba9;--regional-light:#d9f2f3;--regiona
 .map-placeholder{min-height:180px;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:var(--ivory);border:1px solid var(--rose);border-radius:10px;margin:12px 0;padding:16px;text-align:center}.map-placeholder small{color:var(--charcoal)}@media(prefers-reduced-motion:reduce){.welcome{display:none!important}*{scroll-behavior:auto!important}}
 
 .analytics-consent{position:fixed;bottom:14px;left:14px;max-width:min(420px,calc(100vw - 28px));z-index:1000;background:#FFFAF6;border:1px solid #DDB7BC;border-radius:12px;padding:16px;box-shadow:0 4px 24px #30292a30;color:#30292A}.analytics-consent h2{font-size:1.2rem;margin:0 0 8px}.analytics-consent p{font-size:.9rem;margin:0 0 12px}.analytics-consent>div{display:flex;gap:8px;flex-wrap:wrap}.analytics-consent[hidden],#analytics-settings[hidden]{display:none!important}
+
+.privacy-page{max-width:850px;margin:24px auto;padding:clamp(20px,5vw,48px);background:var(--ivory);border-radius:12px}.privacy-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7;color:var(--charcoal)}
