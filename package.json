@@ -4,11 +4,15 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node scripts/build.mjs && npx serve dist",
-    "build": "node --check src/admin.js && node --check src/client.js && node --check api/admin-upload.js && node --test tests/*.test.mjs && node scripts/build.mjs",
+    "dev": "npm run build && npx serve dist",
+    "build": "node --check src/admin.js && node --check src/client.js && node --check api/admin-upload.js && node --test tests/*.test.mjs && node scripts/build.mjs && esbuild src/blob-client.mjs --bundle --platform=browser --format=esm --outfile=dist/assets/blob-client.js",
     "test": "node --test tests/*.test.mjs"
   },
   "devDependencies": {
-    "serve": "^14.2.4"
+    "serve": "^14.2.4",
+    "esbuild": "^0.25.0"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.0.0"
   }
 }

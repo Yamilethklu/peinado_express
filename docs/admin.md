@@ -4,3 +4,6 @@ Ruta `/admin/`. Configura en Vercel `ADMIN_ACCESS_KEY` (clave aleatoria de 24+ c
 Horarios: siete días separados por ·, por ejemplo Lunes 8:00–21:00 · Martes 8:00–21:00.
 
 Después de configurar las dos variables de entorno en producción, desplegar nuevamente y comprobar el acceso a /admin/, guardar un cambio autorizado y verificar su publicación.
+
+## Videos grandes (opcional)
+En Vercel, conecta un almacén Blob público al proyecto existente y verifica que BLOB_READ_WRITE_TOKEN esté disponible solo en servidor. Realiza otro despliegue. El panel permite videos MP4/WebM de hasta 100 MB por archivo, mediante carga directa autorizada. Las fotos y videos pequeños conservan el flujo anterior. Solo cargar material autorizado para publicación pública; quitar de la galería no elimina el archivo almacenado. Revisar cuotas y costos de almacenamiento antes de habilitarlo. No publicar ni compartir el token.
