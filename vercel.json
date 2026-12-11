@@ -51,11 +51,11 @@
       "destination": "/api/page"
     },
     {
-      "source": "/sucursales/:slug",
+      "source": "/sucursales/:slug/",
       "destination": "/api/page?slug=:slug"
     },
     {
-      "source": "/privacidad",
+      "source": "/privacidad/",
       "destination": "/api/page?slug=privacidad"
     }
   ],
