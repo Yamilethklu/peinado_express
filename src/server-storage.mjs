@@ -1,0 +1,8 @@
+import {randomUUID} from 'node:crypto';
+export const projectURL='https://fyqtqmrxcwkmfmhdcxhk.supabase.co';
+export const enabled=()=>Boolean(process.env.SUPABASE_SERVICE_ROLE_KEY);
+export function headers(){const key=process.env.SUPABASE_SERVICE_ROLE_KEY;if(!key)throw Error('Supabase pendiente de configurar');return {apikey:key,Authorization:'Bearer '+key}}
+const endpoint=projectURL+'/rest/v1/site_content';
+export async function readContent(){const r=await fetch(endpoint+'?id=eq.main&select=data,revision',{headers:headers(),cache:'no-store'});if(!r.ok)throw Error('Supabase lectura '+r.status);const rows=await r.json();if(rows.length!==1)throw Error('Contenido no disponible');return {data:rows[0].data,sha:rows[0].revision,backend:'supabase'}}
+export async function writeContent(data,sha){if(!/^[a-f0-9-]{36}$/.test(sha))throw Error('Versión inválida');const revision=randomUUID();const r=await fetch(endpoint+'?id=eq.main&revision=eq.'+encodeURIComponent(sha),{method:'PATCH',headers:{...headers(),'Content-Type':'application/json',Prefer:'return=representation'},body:JSON.stringify({data,revision,updated_at:new Date().toISOString()})});if(!r.ok)throw Error('Supabase escritura '+r.status);const rows=await r.json();return rows.length?{sha:revision,backend:'supabase'}:null}
+export async function uploadMedia(path,bytes,type){const r=await fetch(projectURL+'/storage/v1/object/peinado-media/'+path,{method:'POST',headers:{...headers(),'Content-Type':type,'x-upsert':'false'},body:bytes});if(!r.ok)throw Error('Supabase almacenamiento '+r.status);return projectURL+'/storage/v1/object/public/peinado-media/'+path}

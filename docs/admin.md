@@ -13,3 +13,6 @@ En la pestaña Call Center y Facebook se pueden introducir los identificadores o
 
 ## Aviso de privacidad
 La pestaña Aviso de privacidad permite introducir el texto oficial y aprobar su publicación. No se genera una página legal con información inventada. Los identificadores GA4 y Meta Pixel no se pueden activar sin un aviso publicado. Para retirar el aviso, primero desactivar ambos identificadores. El texto debe ser revisado y autorizado por la responsable del negocio; la validación técnica no acredita cumplimiento legal.
+
+## Supabase (cuenta Fernanda)
+Proyecto fyqtqmrxcwkmfmhdcxhk, bucket peinado-media, tabla site_content. Activar con SUPABASE_SERVICE_ROLE_KEY (clave JWT service_role legacy del proyecto nuevo) solo en Vercel, Production, nunca en GitHub ni en el cliente. El sitio renderiza contenido de Supabase al consultar las páginas; el guardado no requiere commit. Las imágenes pequeñas se cargan mediante el servidor; el límite del flujo actual sigue siendo 2 MB por archivo procesado. Los videos grandes conservan por ahora el flujo Blob existente. Antes de activar, comprobar que la copia inicial del catálogo esté actualizada. No borrar GitHub ni el token hasta validar el cambio. Si la clave no existe, sigue funcionando el flujo anterior.

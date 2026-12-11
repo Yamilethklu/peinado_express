@@ -44,5 +44,24 @@
         }
       ]
     }
-  ]
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/page"
+    },
+    {
+      "source": "/sucursales/:slug/",
+      "destination": "/api/page?slug=:slug"
+    },
+    {
+      "source": "/privacidad/",
+      "destination": "/api/page?slug=privacidad"
+    }
+  ],
+  "functions": {
+    "api/page.js": {
+      "includeFiles": "src/content.json"
+    }
+  }
 }
