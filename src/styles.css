@@ -54,3 +54,44 @@ body[data-region=veracruz]{--regional:#099ba9;--regional-light:#d9f2f3;--regiona
 
 /* Compact WhatsApp booking alongside the service name and price. */
 .service-detail{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:10px;row-gap:3px;align-items:center}.service-detail>span{grid-column:1;grid-row:1}.service-detail>strong{grid-column:1;grid-row:2}.service-detail>small{grid-column:1/-1;grid-row:3}.service-detail .service-booking{grid-column:2;grid-row:1/span 2;align-self:stretch;justify-self:end;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1px;min-width:58px;min-height:44px;max-width:72px;margin:0;padding:4px 7px;border-radius:13px;background:#08783f;color:white;font-size:.68rem;line-height:1.15;white-space:nowrap}.service-booking svg{width:21px;height:21px;flex-shrink:0}.service-booking span{font-weight:700}
+
+/* Distinct matte branch identities; home and administration remain unchanged. */
+body[data-branch="coatepec"]{--branch-matte:#E1D6EC;--branch-light:#F4EFF8;--branch-mid:#D2BCE4;--branch-ink:#67447D;--regional:#D2BCE4;--regional-light:#F4EFF8;--regional-mid:#E1D6EC;--wine:#67447D;--rose:#D2BCE4;--nude:#F4EFF8;--ivory:#FFFCF8;--charcoal:#242124}
+body[data-branch="xalapa-araucarias"]{--branch-matte:#F3E3A3;--branch-light:#FCF7E4;--branch-mid:#E6CA68;--branch-ink:#654E13;--regional:#E6CA68;--regional-light:#FCF7E4;--regional-mid:#F3E3A3;--wine:#654E13;--rose:#E6CA68;--nude:#FCF7E4;--ivory:#FFFCF8;--charcoal:#242124}
+body[data-branch="xalapa-avila-camacho"]{--branch-matte:#DCE9A7;--branch-light:#F3F7DF;--branch-mid:#C6D981;--branch-ink:#43551A;--regional:#C6D981;--regional-light:#F3F7DF;--regional-mid:#DCE9A7;--wine:#43551A;--rose:#C6D981;--nude:#F3F7DF;--ivory:#FFFCF8;--charcoal:#242124}
+body[data-branch="xalapa-cumbres"]{--branch-matte:#D8C1AD;--branch-light:#F3E8DF;--branch-mid:#C5A38B;--branch-ink:#62422F;--regional:#C5A38B;--regional-light:#F3E8DF;--regional-mid:#D8C1AD;--wine:#62422F;--rose:#C5A38B;--nude:#F3E8DF;--ivory:#FFFCF8;--charcoal:#242124}
+body[data-branch="veracruz"]{--branch-matte:#B7DDDA;--branch-light:#E9F5F3;--branch-mid:#90C8C3;--branch-ink:#235E5B;--regional:#90C8C3;--regional-light:#E9F5F3;--regional-mid:#B7DDDA;--wine:#235E5B;--rose:#90C8C3;--nude:#E9F5F3;--ivory:#FFFCF8;--charcoal:#242124}
+body[data-branch="merida"]{--branch-matte:#EBC9D0;--branch-light:#FAEDF0;--branch-mid:#DDA9B5;--branch-ink:#783E50;--regional:#DDA9B5;--regional-light:#FAEDF0;--regional-mid:#EBC9D0;--wine:#783E50;--rose:#DDA9B5;--nude:#FAEDF0;--ivory:#FFFCF8;--charcoal:#242124}
+
+body[data-branch][data-region]{background:var(--branch-light);color:var(--charcoal)}
+body[data-branch][data-region] header{background:var(--branch-matte)}
+body[data-branch] header nav{background:var(--branch-light);border-color:var(--branch-mid)}
+body[data-branch] header nav a{color:#242124}
+body[data-branch] header nav a:hover,body[data-branch] header nav a[aria-current=page]{background:var(--branch-mid);color:var(--branch-ink)}
+body[data-branch][data-region] .branch-heading{background:var(--branch-matte);border-bottom-color:var(--branch-ink)}
+body[data-branch] .branch-gallery{background:var(--branch-light)}
+body[data-branch] .price-section{background:var(--branch-matte)}
+body[data-branch] .branch-promotions{background:var(--branch-light)}
+body[data-branch] .visit-card:first-child{background:var(--branch-matte)}
+body[data-branch] .visit-card:last-child{background:var(--branch-mid)}
+body[data-branch] main h1,body[data-branch] main h2,body[data-branch] main h3{color:var(--branch-ink);background:none;text-shadow:none}
+body[data-branch][data-region] .service-square{border-color:var(--branch-mid);background:var(--branch-light);box-shadow:none}
+body[data-branch][data-region] .service-square summary{background:#E1D6EC;color:#242124}
+body[data-branch][data-region] .service-square:nth-child(4n+2) summary{background:#F3E3A3;color:#242124}
+body[data-branch][data-region] .service-square:nth-child(4n+3) summary{background:#DCE9A7;color:#242124}
+body[data-branch][data-region] .service-square:nth-child(4n+4) summary{background:#D8C1AD;color:#242124}
+body[data-branch][data-region] .service-square .service-expand{border-color:#39332F;color:#39332F}
+body[data-branch] .service-hint{color:#39332F}
+body[data-branch] .service-details{background:var(--branch-light)}
+body[data-branch] .service-detail strong{color:var(--branch-ink)}
+body[data-branch] .parking-badge{background:var(--branch-light);color:#242124;border-color:var(--branch-mid)}
+body[data-branch] .media-track,body[data-branch] .card,body[data-branch] .branch-map{background:var(--branch-light);border-color:var(--branch-mid)}
+body[data-branch] .media-controls button{background:var(--branch-mid);color:#242124;border-color:var(--branch-ink);box-shadow:none}
+body[data-branch] footer{background:var(--branch-matte);border-top-color:var(--branch-mid);color:#242124}
+body[data-branch] .footer-grid a{color:var(--branch-ink)}
+body[data-branch] .footer-grid .social-facebook{color:#fff}
+body[data-branch][data-region] .copyright{background:var(--branch-mid);color:#242124}
+body[data-branch] .contacts .wa{background:#08783f;color:#fff}
+body[data-branch] .social-instagram{background:#9B365F;color:#fff;border-color:#9B365F}
+body[data-branch] .is-loading .welcome{background:var(--branch-light)}
+body[data-branch] .welcome-line{background:var(--branch-mid)}
