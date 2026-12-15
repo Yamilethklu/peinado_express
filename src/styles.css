@@ -76,10 +76,8 @@ body[data-branch] .visit-card:first-child{background:var(--branch-matte)}
 body[data-branch] .visit-card:last-child{background:var(--branch-mid)}
 body[data-branch] main h1,body[data-branch] main h2,body[data-branch] main h3{color:var(--branch-ink);background:none;text-shadow:none}
 body[data-branch][data-region] .service-square{border-color:var(--branch-mid);background:var(--branch-light);box-shadow:none}
-body[data-branch][data-region] .service-square summary{background:#E1D6EC;color:#242124}
-body[data-branch][data-region] .service-square:nth-child(4n+2) summary{background:#F3E3A3;color:#242124}
-body[data-branch][data-region] .service-square:nth-child(4n+3) summary{background:#DCE9A7;color:#242124}
-body[data-branch][data-region] .service-square:nth-child(4n+4) summary{background:#D8C1AD;color:#242124}
+body[data-branch][data-region] .service-square summary{background:linear-gradient(135deg,var(--branch-light) 0%,var(--branch-matte) 44%,var(--branch-mid) 100%);color:#211D21}
+body[data-branch][data-region] .service-square:nth-child(even) summary{background:linear-gradient(135deg,var(--branch-matte) 0%,var(--branch-mid) 100%);color:#211D21}
 body[data-branch][data-region] .service-square .service-expand{border-color:#39332F;color:#39332F}
 body[data-branch] .service-hint{color:#39332F}
 body[data-branch] .service-details{background:var(--branch-light)}
@@ -95,3 +93,19 @@ body[data-branch] .contacts .wa{background:#08783f;color:#fff}
 body[data-branch] .social-instagram{background:#9B365F;color:#fff;border-color:#9B365F}
 body[data-branch] .is-loading .welcome{background:var(--branch-light)}
 body[data-branch] .welcome-line{background:var(--branch-mid)}
+
+/* Tonal matte service cards and the original silver stylist-tool motif throughout public pages. */
+body[data-branch][data-region]{background-color:var(--branch-light);background-image:url('decor.svg');background-repeat:repeat;background-size:640px 480px}
+body[data-region] header,body[data-region] .slogan,body[data-region] .intro,body[data-region] .campaign,body[data-region] .branch-heading,body[data-region] .branch-gallery,body[data-region] .price-section,body[data-region] .visit-card,body[data-region] footer,body[data-region] .copyright,body[data-region] .is-loading .welcome{background-image:url('decor.svg');background-repeat:repeat;background-size:640px 480px}
+body[data-region] .service-details{background-image:linear-gradient(rgba(255,252,248,.55),rgba(255,252,248,.55)),url('decor.svg');background-size:auto,640px 480px}
+body[data-branch][data-region] .service-square summary{background-image:linear-gradient(135deg,var(--branch-light),var(--branch-matte) 48%,var(--branch-mid));}
+body[data-branch][data-region] .service-square:nth-child(even) summary{background-image:linear-gradient(135deg,var(--branch-matte),var(--branch-mid));}
+body[data-branch][data-region] .service-square{border-color:var(--branch-ink);border-radius:10px;box-shadow:0 2px 6px #24212412}
+body[data-branch] .service-square summary .service-category{font-size:1.18rem;font-weight:700;color:#211D21;line-height:1.25}
+body[data-branch] .service-square summary .service-hint{font-size:.82rem;font-weight:600;color:#30282F}
+body[data-branch][data-region] .service-square .service-expand{background:#ffffff66;border:1.5px solid var(--branch-ink);color:var(--branch-ink);font-weight:700}
+body[data-branch] .service-detail>span{font-weight:700;color:#211D21}
+body[data-branch] .service-detail>strong{font-size:1rem;font-weight:700;color:var(--branch-ink)}
+body[data-branch] main h1,body[data-branch] main h2,body[data-branch] main h3{font-weight:700}
+body[data-branch] .price-section{width:min(1320px,calc(100% - 24px));box-sizing:border-box}
+@media(max-width:520px){body[data-branch] .service-square summary .service-category{font-size:1.12rem}}
