@@ -15,20 +15,20 @@
       "services": [
         {
           "category": "Corte y peinado",
-          "name": "Corte caballero",
+          "name": "Corte para caballero",
           "price": 220,
-          "priceNote": "Incluye shampoo y masaje."
+          "priceNote": "Incluye champú y masaje."
         },
         {
           "category": "Corte y peinado",
-          "name": "Corte infantil hasta 10 años",
+          "name": "Corte infantil (hasta 10 años)",
           "price": 180
         },
         {
           "category": "Corte y peinado",
-          "name": "Corte dama con planchado",
+          "name": "Corte para dama con planchado",
           "price": 300,
-          "priceNote": "Desde. Incluye shampoo; varía según largo y abundancia."
+          "priceNote": "Desde. Incluye champú; varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
@@ -74,30 +74,30 @@
         },
         {
           "category": "Color y efectos",
-          "name": "Efectos de color, rayos, baby lights, balayage, ombré, falso crecimiento y mechas",
+          "name": "Efectos de color, rayos, babylights, balayage, ombré, falso crecimiento y mechas",
           "price": 1700,
           "priceNote": "Desde. Requiere valoración previa; cotización según complejidad, largo y abundancia."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina sin formol",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina sin formol",
           "price": null,
           "priceNote": "Enriquecida con queratina hidrolizada, aminoácidos y vitaminas; ayuda a reducir frizz y mejorar brillo y manejabilidad."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina biomimética",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina biomimética",
           "price": 1500,
-          "priceNote": "Desde. Efecto espejo, libre de formol. Duración 2.5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
+          "priceNote": "Desde. Efecto espejo, libre de formol. Duración: de 2,5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina vegana",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina vegana",
           "price": 1500,
           "priceNote": "Desde. Reduce el frizz; consulta detalles y resultado esperado."
         },
         {
-          "category": "Keratinas y alaciados",
+          "category": "Queratinas y alaciados",
           "name": "Boto Keratina",
           "price": null
         },
@@ -144,12 +144,12 @@
         },
         {
           "category": "Uñas",
-          "name": "Manicure Spa",
+          "name": "Manicura spa",
           "price": 190
         },
         {
           "category": "Uñas",
-          "name": "Pedicure Spa",
+          "name": "Pedicura spa",
           "price": 340,
           "priceNote": "Incluye microdermoabrasión, retiro de callosidades y pulido."
         },
@@ -157,13 +157,13 @@
           "category": "Uñas",
           "name": "Polish, Gelish o gel (aplicación)",
           "price": 150,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
           "name": "Polish, Gelish o gel (remover y aplicar)",
           "price": 230,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
@@ -179,7 +179,7 @@
           "category": "Uñas",
           "name": "Uñas Gel Tip con Gelish, Polish o color",
           "price": 320,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
@@ -189,15 +189,15 @@
         },
         {
           "category": "Uñas",
-          "name": "Pedicure con acrílico medicado",
+          "name": "Pedicura con acrílico medicado",
           "price": 440,
-          "priceNote": "Desde. Incluye pedicure y tratamiento de onicoplastia de una uña."
+          "priceNote": "Desde. Incluye pedicura y tratamiento de onicoplastia de una uña."
         },
         {
           "category": "Uñas",
-          "name": "Manicure con acrílico medicado",
+          "name": "Manicura con acrílico medicado",
           "price": 290,
-          "priceNote": "Desde. Incluye manicure y tratamiento de una uña; cotizar según cantidad de uñas."
+          "priceNote": "Desde. Incluye manicura y tratamiento de una uña; cotizar según cantidad de uñas."
         },
         {
           "category": "Uñas",
@@ -213,11 +213,11 @@
           "category": "Maquillaje y novias",
           "name": "Maquillaje HD",
           "price": 890,
-          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas de tira y productos MAC de alta definición."
+          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas en tira y productos MAC de alta definición."
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje aerógrafo",
+          "name": "Maquillaje con aerógrafo",
           "price": 990,
           "priceNote": "Alta definición, ultraligero y de larga duración, ideal para eventos."
         },
@@ -331,10 +331,10 @@
       "parkingNote": "Sin estacionamiento propio.",
       "extraPhones": [],
       "categoryNotes": {
-        "Depilación": "Cera 100% natural de baja fusión, con producto pre y post depilatorio. Pregunta por paquetes y promociones.",
+        "Depilación": "Cera 100 % natural de baja fusión, con producto predepilatorio y posdepilatorio. Pregunta por paquetes y promociones.",
         "Cejas y pestañas": "Pregunta por nuestros paquetes de mirada.",
         "Uñas": "Utilizamos productos seguros para tu salud.",
-        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o keratinas anteriores."
+        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o queratinas anteriores."
       }
     },
     {
@@ -350,20 +350,20 @@
       "services": [
         {
           "category": "Corte y peinado",
-          "name": "Corte caballero",
+          "name": "Corte para caballero",
           "price": 220,
-          "priceNote": "Incluye shampoo y masaje."
+          "priceNote": "Incluye champú y masaje."
         },
         {
           "category": "Corte y peinado",
-          "name": "Corte infantil hasta 10 años",
+          "name": "Corte infantil (hasta 10 años)",
           "price": 180
         },
         {
           "category": "Corte y peinado",
-          "name": "Corte dama con planchado",
+          "name": "Corte para dama con planchado",
           "price": 300,
-          "priceNote": "Desde. Incluye shampoo; varía según largo y abundancia."
+          "priceNote": "Desde. Incluye champú; varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
@@ -409,30 +409,30 @@
         },
         {
           "category": "Color y efectos",
-          "name": "Efectos de color, rayos, baby lights, balayage, ombré, falso crecimiento y mechas",
+          "name": "Efectos de color, rayos, babylights, balayage, ombré, falso crecimiento y mechas",
           "price": 1700,
           "priceNote": "Desde. Requiere valoración previa; cotización según complejidad, largo y abundancia."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina sin formol",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina sin formol",
           "price": null,
           "priceNote": "Enriquecida con queratina hidrolizada, aminoácidos y vitaminas; ayuda a reducir frizz y mejorar brillo y manejabilidad."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina biomimética",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina biomimética",
           "price": 1500,
-          "priceNote": "Desde. Efecto espejo, libre de formol. Duración 2.5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
+          "priceNote": "Desde. Efecto espejo, libre de formol. Duración: de 2,5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina vegana",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina vegana",
           "price": 1500,
           "priceNote": "Desde. Reduce el frizz; consulta detalles y resultado esperado."
         },
         {
-          "category": "Keratinas y alaciados",
+          "category": "Queratinas y alaciados",
           "name": "Boto Keratina",
           "price": null
         },
@@ -479,12 +479,12 @@
         },
         {
           "category": "Uñas",
-          "name": "Manicure Spa",
+          "name": "Manicura spa",
           "price": 190
         },
         {
           "category": "Uñas",
-          "name": "Pedicure Spa",
+          "name": "Pedicura spa",
           "price": 340,
           "priceNote": "Incluye microdermoabrasión, retiro de callosidades y pulido."
         },
@@ -492,13 +492,13 @@
           "category": "Uñas",
           "name": "Polish, Gelish o gel (aplicación)",
           "price": 150,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
           "name": "Polish, Gelish o gel (remover y aplicar)",
           "price": 230,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
@@ -514,7 +514,7 @@
           "category": "Uñas",
           "name": "Uñas Gel Tip con Gelish, Polish o color",
           "price": 320,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
@@ -524,15 +524,15 @@
         },
         {
           "category": "Uñas",
-          "name": "Pedicure con acrílico medicado",
+          "name": "Pedicura con acrílico medicado",
           "price": 440,
-          "priceNote": "Desde. Incluye pedicure y tratamiento de onicoplastia de una uña."
+          "priceNote": "Desde. Incluye pedicura y tratamiento de onicoplastia de una uña."
         },
         {
           "category": "Uñas",
-          "name": "Manicure con acrílico medicado",
+          "name": "Manicura con acrílico medicado",
           "price": 290,
-          "priceNote": "Desde. Incluye manicure y tratamiento de una uña; cotizar según cantidad de uñas."
+          "priceNote": "Desde. Incluye manicura y tratamiento de una uña; cotizar según cantidad de uñas."
         },
         {
           "category": "Uñas",
@@ -548,11 +548,11 @@
           "category": "Maquillaje y novias",
           "name": "Maquillaje HD",
           "price": 890,
-          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas de tira y productos MAC de alta definición."
+          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas en tira y productos MAC de alta definición."
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje aerógrafo",
+          "name": "Maquillaje con aerógrafo",
           "price": 990,
           "priceNote": "Alta definición, ultraligero y de larga duración, ideal para eventos."
         },
@@ -668,10 +668,10 @@
         "2288139192"
       ],
       "categoryNotes": {
-        "Depilación": "Cera 100% natural de baja fusión, con producto pre y post depilatorio. Pregunta por paquetes y promociones.",
+        "Depilación": "Cera 100 % natural de baja fusión, con producto predepilatorio y posdepilatorio. Pregunta por paquetes y promociones.",
         "Cejas y pestañas": "Pregunta por nuestros paquetes de mirada.",
         "Uñas": "Utilizamos productos seguros para tu salud.",
-        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o keratinas anteriores."
+        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o queratinas anteriores."
       }
     },
     {
@@ -687,20 +687,20 @@
       "services": [
         {
           "category": "Corte y peinado",
-          "name": "Corte caballero",
+          "name": "Corte para caballero",
           "price": 220,
-          "priceNote": "Incluye shampoo y masaje."
+          "priceNote": "Incluye champú y masaje."
         },
         {
           "category": "Corte y peinado",
-          "name": "Corte infantil hasta 10 años",
+          "name": "Corte infantil (hasta 10 años)",
           "price": 180
         },
         {
           "category": "Corte y peinado",
-          "name": "Corte dama con planchado",
+          "name": "Corte para dama con planchado",
           "price": 300,
-          "priceNote": "Desde. Incluye shampoo; varía según largo y abundancia."
+          "priceNote": "Desde. Incluye champú; varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
@@ -746,30 +746,30 @@
         },
         {
           "category": "Color y efectos",
-          "name": "Efectos de color, rayos, baby lights, balayage, ombré, falso crecimiento y mechas",
+          "name": "Efectos de color, rayos, babylights, balayage, ombré, falso crecimiento y mechas",
           "price": 1700,
           "priceNote": "Desde. Requiere valoración previa; cotización según complejidad, largo y abundancia."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina sin formol",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina sin formol",
           "price": null,
           "priceNote": "Enriquecida con queratina hidrolizada, aminoácidos y vitaminas; ayuda a reducir frizz y mejorar brillo y manejabilidad."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina biomimética",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina biomimética",
           "price": 1500,
-          "priceNote": "Desde. Efecto espejo, libre de formol. Duración 2.5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
+          "priceNote": "Desde. Efecto espejo, libre de formol. Duración: de 2,5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina vegana",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina vegana",
           "price": 1500,
           "priceNote": "Desde. Reduce el frizz; consulta detalles y resultado esperado."
         },
         {
-          "category": "Keratinas y alaciados",
+          "category": "Queratinas y alaciados",
           "name": "Boto Keratina",
           "price": null
         },
@@ -816,12 +816,12 @@
         },
         {
           "category": "Uñas",
-          "name": "Manicure Spa",
+          "name": "Manicura spa",
           "price": 190
         },
         {
           "category": "Uñas",
-          "name": "Pedicure Spa",
+          "name": "Pedicura spa",
           "price": 340,
           "priceNote": "Incluye microdermoabrasión, retiro de callosidades y pulido."
         },
@@ -829,13 +829,13 @@
           "category": "Uñas",
           "name": "Polish, Gelish o gel (aplicación)",
           "price": 150,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
           "name": "Polish, Gelish o gel (remover y aplicar)",
           "price": 230,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
@@ -851,7 +851,7 @@
           "category": "Uñas",
           "name": "Uñas Gel Tip con Gelish, Polish o color",
           "price": 320,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
@@ -861,15 +861,15 @@
         },
         {
           "category": "Uñas",
-          "name": "Pedicure con acrílico medicado",
+          "name": "Pedicura con acrílico medicado",
           "price": 440,
-          "priceNote": "Desde. Incluye pedicure y tratamiento de onicoplastia de una uña."
+          "priceNote": "Desde. Incluye pedicura y tratamiento de onicoplastia de una uña."
         },
         {
           "category": "Uñas",
-          "name": "Manicure con acrílico medicado",
+          "name": "Manicura con acrílico medicado",
           "price": 290,
-          "priceNote": "Desde. Incluye manicure y tratamiento de una uña; cotizar según cantidad de uñas."
+          "priceNote": "Desde. Incluye manicura y tratamiento de una uña; cotizar según cantidad de uñas."
         },
         {
           "category": "Uñas",
@@ -885,11 +885,11 @@
           "category": "Maquillaje y novias",
           "name": "Maquillaje HD",
           "price": 890,
-          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas de tira y productos MAC de alta definición."
+          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas en tira y productos MAC de alta definición."
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje aerógrafo",
+          "name": "Maquillaje con aerógrafo",
           "price": 990,
           "priceNote": "Alta definición, ultraligero y de larga duración, ideal para eventos."
         },
@@ -1003,10 +1003,10 @@
       "parkingNote": "Estacionamiento disponible.",
       "extraPhones": [],
       "categoryNotes": {
-        "Depilación": "Cera 100% natural de baja fusión, con producto pre y post depilatorio. Pregunta por paquetes y promociones.",
+        "Depilación": "Cera 100 % natural de baja fusión, con producto predepilatorio y posdepilatorio. Pregunta por paquetes y promociones.",
         "Cejas y pestañas": "Pregunta por nuestros paquetes de mirada.",
         "Uñas": "Utilizamos productos seguros para tu salud.",
-        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o keratinas anteriores."
+        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o queratinas anteriores."
       }
     },
     {
@@ -1022,20 +1022,20 @@
       "services": [
         {
           "category": "Corte y peinado",
-          "name": "Corte caballero",
+          "name": "Corte para caballero",
           "price": 220,
-          "priceNote": "Incluye shampoo y masaje."
+          "priceNote": "Incluye champú y masaje."
         },
         {
           "category": "Corte y peinado",
-          "name": "Corte infantil hasta 10 años",
+          "name": "Corte infantil (hasta 10 años)",
           "price": 180
         },
         {
           "category": "Corte y peinado",
-          "name": "Corte dama con planchado",
+          "name": "Corte para dama con planchado",
           "price": 300,
-          "priceNote": "Desde. Incluye shampoo; varía según largo y abundancia."
+          "priceNote": "Desde. Incluye champú; varía según largo y abundancia."
         },
         {
           "category": "Corte y peinado",
@@ -1081,30 +1081,30 @@
         },
         {
           "category": "Color y efectos",
-          "name": "Efectos de color, rayos, baby lights, balayage, ombré, falso crecimiento y mechas",
+          "name": "Efectos de color, rayos, babylights, balayage, ombré, falso crecimiento y mechas",
           "price": 1700,
           "priceNote": "Desde. Requiere valoración previa; cotización según complejidad, largo y abundancia."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina sin formol",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina sin formol",
           "price": null,
           "priceNote": "Enriquecida con queratina hidrolizada, aminoácidos y vitaminas; ayuda a reducir frizz y mejorar brillo y manejabilidad."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina biomimética",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina biomimética",
           "price": 1500,
-          "priceNote": "Desde. Efecto espejo, libre de formol. Duración 2.5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
+          "priceNote": "Desde. Efecto espejo, libre de formol. Duración: de 2,5 a 3 horas; efecto hasta 3 meses con cuidado adecuado. Varía según largo, abundancia y porosidad."
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina vegana",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina vegana",
           "price": 1500,
           "priceNote": "Desde. Reduce el frizz; consulta detalles y resultado esperado."
         },
         {
-          "category": "Keratinas y alaciados",
+          "category": "Queratinas y alaciados",
           "name": "Boto Keratina",
           "price": null
         },
@@ -1151,12 +1151,12 @@
         },
         {
           "category": "Uñas",
-          "name": "Manicure Spa",
+          "name": "Manicura spa",
           "price": 190
         },
         {
           "category": "Uñas",
-          "name": "Pedicure Spa",
+          "name": "Pedicura spa",
           "price": 340,
           "priceNote": "Incluye microdermoabrasión, retiro de callosidades y pulido."
         },
@@ -1164,13 +1164,13 @@
           "category": "Uñas",
           "name": "Polish, Gelish o gel (aplicación)",
           "price": 150,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
           "name": "Polish, Gelish o gel (remover y aplicar)",
           "price": 230,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
@@ -1186,7 +1186,7 @@
           "category": "Uñas",
           "name": "Uñas Gel Tip con Gelish, Polish o color",
           "price": 320,
-          "priceNote": "Decoración se cotiza según diseño."
+          "priceNote": "La decoración se cotiza según el diseño."
         },
         {
           "category": "Uñas",
@@ -1196,15 +1196,15 @@
         },
         {
           "category": "Uñas",
-          "name": "Pedicure con acrílico medicado",
+          "name": "Pedicura con acrílico medicado",
           "price": 440,
-          "priceNote": "Desde. Incluye pedicure y tratamiento de onicoplastia de una uña."
+          "priceNote": "Desde. Incluye pedicura y tratamiento de onicoplastia de una uña."
         },
         {
           "category": "Uñas",
-          "name": "Manicure con acrílico medicado",
+          "name": "Manicura con acrílico medicado",
           "price": 290,
-          "priceNote": "Desde. Incluye manicure y tratamiento de una uña; cotizar según cantidad de uñas."
+          "priceNote": "Desde. Incluye manicura y tratamiento de una uña; cotizar según cantidad de uñas."
         },
         {
           "category": "Uñas",
@@ -1220,11 +1220,11 @@
           "category": "Maquillaje y novias",
           "name": "Maquillaje HD",
           "price": 890,
-          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas de tira y productos MAC de alta definición."
+          "priceNote": "Incluye skin care, correcciones, primers, fijador, pestañas en tira y productos MAC de alta definición."
         },
         {
           "category": "Maquillaje y novias",
-          "name": "Maquillaje aerógrafo",
+          "name": "Maquillaje con aerógrafo",
           "price": 990,
           "priceNote": "Alta definición, ultraligero y de larga duración, ideal para eventos."
         },
@@ -1365,10 +1365,10 @@
         "2286883015"
       ],
       "categoryNotes": {
-        "Depilación": "Cera 100% natural de baja fusión, con producto pre y post depilatorio. Pregunta por paquetes y promociones. Láser de diodo español: requiere valoración previa sin costo.",
+        "Depilación": "Cera 100 % natural de baja fusión, con producto predepilatorio y posdepilatorio. Pregunta por paquetes y promociones. Láser de diodo español: requiere valoración previa sin costo.",
         "Cejas y pestañas": "Pregunta por nuestros paquetes de mirada.",
         "Uñas": "Utilizamos productos seguros para tu salud.",
-        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o keratinas anteriores."
+        "Color y efectos": "Para orientarte mejor, comparte con tu sucursal una foto del resultado deseado y otra de tu cabello de espaldas, e informa si tienes tintes, decoloraciones o queratinas anteriores."
       }
     },
     {
@@ -1416,11 +1416,11 @@
           "category": "Corte y peinado",
           "name": "Peinado",
           "price": 550,
-          "priceNote": "Desde; según modelo y largo"
+          "priceNote": "Desde. Según el modelo y el largo."
         },
         {
           "category": "Corte y peinado",
-          "name": "Promoción caballero (tinte + corte gratis)",
+          "name": "Promoción para caballero (tinte + corte gratis)",
           "price": 285
         },
         {
@@ -1430,7 +1430,7 @@
         },
         {
           "category": "Color y efectos",
-          "name": "Sin amoniaco",
+          "name": "Sin amoníaco",
           "price": null
         },
         {
@@ -1459,27 +1459,27 @@
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina sin formol",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina sin formol",
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
+          "category": "Queratinas y alaciados",
           "name": "Boto Keratina",
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina alemana",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina alemana",
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina y corte",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina y corte",
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
+          "category": "Queratinas y alaciados",
           "name": "Alaciado",
           "price": null
         },
@@ -1530,12 +1530,12 @@
         },
         {
           "category": "Uñas",
-          "name": "Manicure",
+          "name": "Manicura",
           "price": null
         },
         {
           "category": "Uñas",
-          "name": "Pedicure",
+          "name": "Pedicura",
           "price": null
         },
         {
@@ -1560,7 +1560,7 @@
         },
         {
           "category": "Uñas",
-          "name": "Jelly (pedicure)",
+          "name": "Jelly (pedicura)",
           "price": 395
         },
         {
@@ -1570,7 +1570,7 @@
         },
         {
           "category": "Uñas",
-          "name": "Paquete pedicure + cambio de gel",
+          "name": "Paquete de pedicura + cambio de gel",
           "price": 645
         },
         {
@@ -1602,7 +1602,7 @@
           "category": "Maquillaje y novias",
           "name": "Maquillaje HD",
           "price": 1100,
-          "priceNote": "Descripción del catálogo: desde $920"
+          "priceNote": "Descripción del catálogo: desde $920."
         },
         {
           "category": "Maquillaje y novias",
@@ -1689,12 +1689,12 @@
         },
         {
           "category": "Corte y peinado",
-          "name": "Corte de cabello rizado dama",
+          "name": "Corte de cabello rizado para dama",
           "price": 450
         },
         {
           "category": "Corte y peinado",
-          "name": "Corte de cabello rizado caballero",
+          "name": "Corte de cabello rizado para caballero",
           "price": 300
         },
         {
@@ -1709,7 +1709,7 @@
         },
         {
           "category": "Color y efectos",
-          "name": "Sin amoniaco",
+          "name": "Sin amoníaco",
           "price": null
         },
         {
@@ -1738,17 +1738,17 @@
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
-          "name": "Keratina sin formol",
+          "category": "Queratinas y alaciados",
+          "name": "Queratina sin formol",
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
+          "category": "Queratinas y alaciados",
           "name": "Brazilian Blowout",
           "price": null
         },
         {
-          "category": "Keratinas y alaciados",
+          "category": "Queratinas y alaciados",
           "name": "Boto Keratina",
           "price": null
         },
@@ -1789,12 +1789,12 @@
         },
         {
           "category": "Uñas",
-          "name": "Manicure",
+          "name": "Manicura",
           "price": null
         },
         {
           "category": "Uñas",
-          "name": "Pedicure",
+          "name": "Pedicura",
           "price": null
         },
         {
@@ -1874,7 +1874,7 @@
   "promotions": [
     {
       "title": "Lunes · Depilación",
-      "description": "15% en depilación con cera europea y, en Cumbres, láser. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "description": "15 % en depilación con cera europea y, en Cumbres, láser. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
       "published": true,
       "branches": [
         "coatepec",
@@ -1884,8 +1884,8 @@
       ]
     },
     {
-      "title": "Martes · Keratinas",
-      "description": "15% en keratinas. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "title": "Martes · Queratinas",
+      "description": "15 % en queratinas. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
       "published": true,
       "branches": [
         "coatepec",
@@ -1896,7 +1896,7 @@
     },
     {
       "title": "Miércoles · Color",
-      "description": "15% en servicios de color. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "description": "15 % en servicios de color. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
       "published": true,
       "branches": [
         "coatepec",
@@ -1907,7 +1907,7 @@
     },
     {
       "title": "Jueves · Terapias capilares",
-      "description": "15% en terapias capilares. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "description": "15 % en terapias capilares. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
       "published": true,
       "branches": [
         "coatepec",
@@ -1918,7 +1918,7 @@
     },
     {
       "title": "Viernes · Peinado Express",
-      "description": "15% en planchado, moldeado y rizos/ondas. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "description": "15 % en planchado, moldeado y rizos y ondas. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
       "published": true,
       "branches": [
         "coatepec",
@@ -1940,7 +1940,7 @@
     },
     {
       "title": "Semana de cumpleaños",
-      "description": "20% de descuento en servicios durante un día de la semana de tu cumpleaños. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
+      "description": "20 % de descuento en servicios durante un día de la semana de tu cumpleaños. Aplican restricciones; no acumulable con otras promociones o descuentos. Vigente hasta nuevo aviso.",
       "published": true,
       "branches": [
         "coatepec",
@@ -2011,11 +2011,11 @@
   },
   "callCenterHours": "Lunes 8:00–20:30 · Martes 8:00–20:30 · Miércoles 8:00–20:30 · Jueves 8:00–20:30 · Viernes 8:00–20:30 · Sábado 8:30–20:30 · Domingo 10:00–15:30",
   "callCenterAfterHours": "Gracias por escribir a Peinado Express. Aunque en este momento nuestra recepción no está disponible, puedo ayudarte a encontrar el servicio que necesitas. Puedes enviar tu consulta por WhatsApp para que nuestro equipo la atienda en horario hábil.",
-  "about": "Somos un concepto integral de belleza y cuidado personal para toda la familia. En una misma visita puedes disfrutar distintos servicios y, cuando la operación lo permite, algunos incluso simultáneamente. Ofrecemos atención profesional, líneas de productos especializadas y amplios horarios. Atendemos con y sin cita, sujeto a disponibilidad. 23 años nos respaldan.",
+  "about": "Somos un concepto integral de belleza y cuidado personal para toda la familia. En una misma visita puedes disfrutar distintos servicios y, cuando la operación lo permite, algunos incluso simultáneamente. Ofrecemos atención profesional, líneas de productos especializadas y amplios horarios. Atendemos con y sin cita, según disponibilidad. 23 años nos respaldan.",
   "policies": [
     [
       "Atención",
-      "Atendemos con y sin cita, sujeto a disponibilidad. Para consultar espacios, cambios o cancelaciones, contacta a tu sucursal."
+      "Atendemos con y sin cita, según disponibilidad. Para consultar espacios, cambios o cancelaciones, contacta a tu sucursal."
     ],
     [
       "Pagos",
