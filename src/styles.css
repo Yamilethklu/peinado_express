@@ -109,3 +109,50 @@ body[data-branch] .service-detail>strong{font-size:1rem;font-weight:700;color:va
 body[data-branch] main h1,body[data-branch] main h2,body[data-branch] main h3{font-weight:700}
 body[data-branch] .price-section{width:min(1320px,calc(100% - 24px));box-sizing:border-box}
 @media(max-width:520px){body[data-branch] .service-square summary .service-category{font-size:1.12rem}}
+
+
+/* Referencia editorial: nube, champán y ornamentos dorados. */
+body[data-region]{--gold:#b99b61;--ink:#302820;--paper:#fffaf5;--blush:#e8c2b9;background:radial-gradient(ellipse at 5% 10%,#f2dcd4,transparent 45%),#f8f2eb;color:var(--ink);padding:clamp(0px,3vw,42px)}
+body[data-region] header,body[data-region] main,body[data-region] footer{max-width:1440px;margin:auto}
+body[data-region] header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 4%;background:#fffaf5;border-top:5px solid var(--gold);border-bottom:1px solid var(--gold);border-radius:12px 12px 0 0}
+body[data-region] header img{width:190px;max-width:100%;filter:none}
+body[data-region] header nav{margin:0;padding:0;background:none;border:0;box-shadow:none;gap:6px}
+body[data-region] header nav a{font:500 .85rem Arial,sans-serif;color:var(--ink);background:none;border:0;border-radius:0;padding:9px 8px}
+body[data-region] header nav a:hover,body[data-region] header nav a[aria-current=page]{background:none;color:#805e38;box-shadow:inset 0 -2px var(--gold)}
+body[data-region] main{background:#fffaf5;box-shadow:0 8px 30px #5b3c2510}
+body[data-region] main h1,body[data-region] main h2,body[data-region] main h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-style:normal;color:var(--ink);background:none;text-shadow:none}
+body[data-region] .slogan,body[data-region] .intro,body[data-region] .campaign,body[data-region] .branch-heading,body[data-region] .branch-gallery,body[data-region] .price-section,body[data-region] .home-catalog{width:100%;max-width:none;margin:0;border-radius:0;border-bottom:1px solid var(--gold);padding:clamp(24px,4vw,58px) 5%;background:radial-gradient(ellipse at 100% 0%,#f3ded5aa,transparent 55%),#fffaf5}
+body[data-region] .slogan{grid-template-columns:1.55fr 1fr;gap:4%;text-align:left;overflow:visible}
+body[data-region] .hero-portrait{height:clamp(260px,34vw,480px);overflow:visible}
+body[data-region] .hero-portrait:after{display:none}
+body[data-region] .hero-portrait img{border:1px solid var(--gold);padding:5px;background:#fffaf5}
+body[data-region] .hero-message{padding:0}
+body[data-region] .slogan h1{font-size:clamp(2.3rem,4.6vw,5rem);line-height:1.05;letter-spacing:-.035em}
+body[data-region] .eyebrow{color:#96664e;letter-spacing:.12em}
+body[data-region] .button,body[data-region] .primary,body[data-region] .outline{background:#e8c2b9;color:#302820;border:1px solid #ad806e;border-radius:22px;font-weight:500}
+body[data-region] .outline{background:transparent;border-color:#b99b61}
+body[data-region] .hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+body[data-region] .ornate:before,body[data-region] .ornate:after,body[data-region] .line{background:linear-gradient(90deg,transparent,#b99b61)}
+body[data-region] .intro-copy{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:4%;text-align:center}
+body[data-region] .intro-copy p{text-align:center;font:1rem/1.65 Arial,sans-serif}
+body[data-region] .intro-copy img{width:100%;aspect-ratio:4/3;object-fit:cover}
+body[data-region] .home-catalog .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+body[data-region] .home-tile{display:grid;grid-template-columns:100px minmax(0,1fr);gap:14px;align-items:center;padding:12px;background:#fffaf5;min-width:0}
+body[data-region] .home-tile img{width:100%;height:100px;object-fit:cover;border-radius:4px}
+body[data-region] .home-tile h3{font:600 1rem/1.3 Arial,sans-serif;margin:0 0 6px}
+body[data-region] .home-tile p{font-size:.8rem;line-height:1.4;margin:0 0 8px}
+body[data-region] .home-tile a,body[data-region] .home-tile button{font-size:.8rem;padding:6px 12px}
+body[data-region] .hero-portrait,body[data-region] .home-tile,body[data-region] .intro-copy img,body[data-region] .service-square,body[data-region] .visit-card{border:1px solid var(--gold);border-radius:3px;outline:1px solid #cdb784;outline-offset:-5px}
+body[data-region] .campaign{background:linear-gradient(120deg,#f6e5df,#eed0c7,#fff5ec)}
+body[data-region] .campaign-slider .media-track{border:1px solid var(--gold);border-radius:4px;box-shadow:none}
+body[data-region] .campaign-slider .media-slide{flex-basis:calc((100% - 24px)/5);border-radius:4px}
+body[data-region] .campaign-slider .media-slide img{aspect-ratio:4/3}
+body[data-branch][data-region] .branch-heading,body[data-branch][data-region] .price-section,body[data-branch][data-region] .visit-card{background:linear-gradient(135deg,#fffaf5 65%,var(--branch-light))}
+body[data-branch][data-region] .service-square summary,body[data-branch][data-region] .service-square:nth-child(even) summary{background:linear-gradient(135deg,#fffaf5 65%,var(--branch-light));color:var(--ink)}
+body[data-branch][data-region] .service-square{border-color:var(--gold);box-shadow:none}
+body[data-region] footer{background:#f8eee5;color:var(--ink);border-top:1px solid var(--gold);padding:30px 5% 0}
+body[data-region] .footer-grid a{color:var(--ink)}
+body[data-region] .footer-grid .social-facebook{color:white}
+body[data-region] .copyright{background:transparent;color:var(--ink);border-top:1px solid #d9c8a5;margin:20px 0 0;padding:12px}
+@media(max-width:900px){body[data-region] header{flex-wrap:wrap;justify-content:center}body[data-region] .home-catalog .grid{grid-template-columns:repeat(2,minmax(0,1fr))}body[data-region] .campaign-slider .media-slide{flex-basis:calc((100% - 12px)/3)}}
+@media(max-width:600px){body[data-region] .slogan{grid-template-columns:1fr;gap:22px}body[data-region] .hero-portrait{height:260px}body[data-region] .intro-copy{grid-template-columns:1fr 1fr}body[data-region] .intro-copy p{grid-column:1/-1;grid-row:2}body[data-region] .home-catalog .grid{grid-template-columns:1fr}body[data-region] .campaign-slider .media-slide{flex-basis:75%}body[data-region] footer{padding-bottom:70px}}
